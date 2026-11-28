@@ -4,6 +4,8 @@ from parser import (
     validate_cash_flow
 )
 from analysis import calculate_growth
+import contextlib
+import io
 
 def main():
     file_path = "assets/Anthropic, PBC - 424(b)(4).html"
@@ -12,33 +14,43 @@ def main():
         extract_financial_statements(file_path)
     )
 
-    print("\n-- Consolidated Income Statement --")
-    print(income_statement.to_string(index=False))
+    # send console output to txt file
 
-    print("\n-- Consolidated Balance Sheet --")
-    print(balance_sheet.to_string(index=False))
+    output_buffer = io.StringIO()
 
-    print("\n-- Consolidated Cash Flow Statement --")
-    print(cash_flow.to_string(index=False))
+    with contextlib.redirect_stdout(output_buffer):
+        print("\n-- Consolidated Income Statement --")
+        print(income_statement.to_string(index=False))
 
-    print("\n-- Balance Sheet Reconciliation --")
+        print("\n-- Consolidated Balance Sheet --")
+        print(balance_sheet.to_string(index=False))
 
-    for period, difference in validate_balance_sheet(
-        balance_sheet
-    ).items():
-        print(f"{period}: {difference:,.2f}")
+        print("\n-- Consolidated Cash Flow Statement --")
+        print(cash_flow.to_string(index=False))
 
-    print("\n-- Cash Flow Reconciliation --")
+        print("\n-- Balance Sheet Reconciliation --")
 
-    for period, difference in validate_cash_flow(
-        cash_flow
-    ).items():
-        print(f"{period}: {difference:,.2f}")
+        for period, difference in validate_balance_sheet(
+                balance_sheet
+        ).items():
+            print(f"{period}: {difference:,.2f}")
 
-    growth_metrics = calculate_growth(income_statement)
+        print("\n-- Cash Flow Reconciliation --")
 
-    print("\n-- Growth Metrics --")
-    print(growth_metrics)
+        for period, difference in validate_cash_flow(
+                cash_flow
+        ).items():
+            print(f"{period}: {difference:,.2f}")
+
+        growth_metrics = calculate_growth(income_statement)
+
+        print("\n-- Growth Metrics --")
+        print(growth_metrics)
+    captured_text = output_buffer.getvalue()
+
+
+    with open('output.txt', 'w', encoding='UTF-8') as f:
+        f.write(captured_text.strip())
 
 if __name__ == "__main__":
     main()

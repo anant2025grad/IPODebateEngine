@@ -8,6 +8,12 @@ def percentage_growth(current, previous):
         return None
     return ((current - previous) / previous) * 100
 
+# reusable function to find ratios quicker
+def percentage_ratio(num, denom):
+    if pd.isna(num) or pd.isna(denom) or denom == 0:
+        return None
+    return f"({(num / denom) * 100})%"
+
 #Compound annual growth rate (CAGR)
 def calculate_cagr(beginning, ending, years):
     if pd.isna(beginning) or pd.isna(ending) or beginning <= 0 or ending < 0 or years <= 0:
@@ -15,8 +21,6 @@ def calculate_cagr(beginning, ending, years):
     return (((ending / beginning) ** (1 / years)) - 1) * 100
 
 #Calculate growth rate from tables using above two functions
-
-
 def calculate_growth(income_statement):
     revenue_2023 = get_metric(income_statement, "Revenue", "FY2023")
     revenue_2024 = get_metric(income_statement, "Revenue", "FY2024")
@@ -40,7 +44,6 @@ def calculate_growth(income_statement):
         key: round(float(value), 2) if value is not None else None
         for key, value in revenue_growth.items()
     }
-
 
 
 
