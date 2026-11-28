@@ -77,5 +77,37 @@ def calculate_profitability(income_statement):
 
     return profitability
 
+def calculate_cash_flow(income_statement,cash_flow):
+    periods = income_statement.columns[1:]
+
+    cash_flow_metrics = {}
+
+    for period in periods:
+        operating_cash_flow = get_metric(cash_flow, "Net cash provided by (used in) operating activities", period)
+        capital_expenditure = get_metric(cash_flow, 	"Purchases of property and equipment", period)
+        leased_asset_prepayments = get_metric(cash_flow, 	"Prepayments for leased assets and equipment", period)
+        revenue = get_metric(income_statement, "Revenue", period)
+
+        free_cash_flow = (None if pd.isna(operating_cash_flow) or pd.isna(capital_expenditure) else float(operating_cash_flow + capital_expenditure))
+        free_cash_flow_margin = percentage_ratio(free_cash_flow, revenue)
+        operating_cash_flow_margin = percentage_ratio(operating_cash_flow, revenue)
+        capital_expenditure_ratio = percentage_ratio(abs(capital_expenditure), revenue)
+        if pd.isna(leased_asset_prepayments) or pd.isna(free_cash_flow):
+            free_cash_flow_after_leased_asset_prepayments = None
+        else:
+            free_cash_flow_after_leased_asset_prepayments = float(free_cash_flow + leased_asset_prepayments)
+
+
+        cash_flow_metrics[period] = {
+            "free_cash_flow": free_cash_flow,
+            "fcf_margin": free_cash_flow_margin,
+            "operating_cash_flow_margin": operating_cash_flow_margin,
+            "capex_ratio": capital_expenditure_ratio,
+            "fcf_after_lease_prepayments": free_cash_flow_after_leased_asset_prepayments
+        }
+
+    return cash_flow_metrics
+
+
 
 
