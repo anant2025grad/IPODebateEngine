@@ -3,7 +3,7 @@ from parser import (
     validate_balance_sheet,
     validate_cash_flow
 )
-from analysis import calculate_growth
+from analysis import calculate_growth, calculate_profitability
 import contextlib
 import io
 
@@ -46,6 +46,12 @@ def main():
 
         print("\n-- Growth Metrics --")
         print(growth_metrics)
+
+        profitability_metrics = calculate_profitability(income_statement)
+
+        print("\n-- Profitability Metrics --")
+        print(profitability_metrics)
+
     captured_text = output_buffer.getvalue()
 
 

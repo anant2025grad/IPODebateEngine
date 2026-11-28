@@ -12,7 +12,7 @@ def percentage_growth(current, previous):
 def percentage_ratio(num, denom):
     if pd.isna(num) or pd.isna(denom) or denom == 0:
         return None
-    return f"({(num / denom) * 100})%"
+    return round(float((num / denom) * 100), 2)
 
 #Compound annual growth rate (CAGR)
 def calculate_cagr(beginning, ending, years):
@@ -44,6 +44,38 @@ def calculate_growth(income_statement):
         key: round(float(value), 2) if value is not None else None
         for key, value in revenue_growth.items()
     }
+
+def calculate_profitability(income_statement):
+    periods = [
+        "FY2023",
+        "FY2024",
+        "FY2025",
+        "9M2025",
+        "9M2026"
+    ]
+
+    profitability = {}
+
+    for period in periods:
+        revenue = get_metric(income_statement, "Revenue", period)
+        operating_income = get_metric(income_statement, "Operating loss", period)
+        compute_expense = get_metric(income_statement, "Compute and infrastructure", period)
+        personnel_expense = get_metric(income_statement, "Personnel", period)
+        operating_expense = get_metric(income_statement, "Total operating expenses", period)
+
+        operating_margin = percentage_ratio(operating_income, revenue)
+        compute_ratio = percentage_ratio(compute_expense, revenue)
+        personnel_ratio = percentage_ratio(personnel_expense, revenue)
+        operating_expense_ratio = percentage_ratio(operating_expense, revenue)
+
+        profitability[period] = {
+            "operating_margin": operating_margin,
+            "compute_expense_ratio": compute_ratio,
+            "personnel_expense_ratio": personnel_ratio,
+            "operating_expense_ratio": operating_expense_ratio
+        }
+
+    return profitability
 
 
 
