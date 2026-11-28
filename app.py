@@ -3,7 +3,7 @@ from parser import (
     validate_balance_sheet,
     validate_cash_flow
 )
-from analysis import calculate_growth, calculate_profitability, calculate_cash_flow
+from analysis import calculate_growth, calculate_profitability, calculate_cash_flow, calculate_liquidity
 import contextlib
 import io
 
@@ -55,6 +55,10 @@ def main():
         cash_flow_metrics = calculate_cash_flow(income_statement, cash_flow)
         print("\n-- Cash Flow Metrics --")
         print(cash_flow_metrics)
+
+        liquidity_metrics = calculate_liquidity(balance_sheet)
+        print("\n-- Liquidity Metrics --")
+        print(liquidity_metrics)
 
     captured_text = output_buffer.getvalue()
 

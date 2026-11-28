@@ -14,6 +14,11 @@ def percentage_ratio(num, denom):
         return None
     return round(float((num / denom) * 100), 2)
 
+def calculate_ratio(num, denom):
+    if pd.isna(num) or pd.isna(denom) or denom == 0:
+        return None
+    return round(float((num / denom)), 2)
+
 #Compound annual growth rate (CAGR)
 def calculate_cagr(beginning, ending, years):
     if pd.isna(beginning) or pd.isna(ending) or beginning <= 0 or ending < 0 or years <= 0:
@@ -108,6 +113,42 @@ def calculate_cash_flow(income_statement,cash_flow):
 
     return cash_flow_metrics
 
+def safe_add(a, b):
+    if pd.isna(a) or pd.isna(b):
+        return None
 
+    return float(a + b)
 
+def safe_subtract(a, b):
+    if pd.isna(a) or pd.isna(b):
+        return None
+    return float(a - b)
 
+def calculate_liquidity(balance_sheet):
+    periods = balance_sheet.columns[1:]
+    liquidity = {}
+    for period in periods:
+        current_assets = get_metric(balance_sheet, "Total current assets", period)
+        current_liabilities = get_metric(balance_sheet, "Total current liabilities", period)
+        cash = get_metric(balance_sheet, "Cash and cash equivalents", period)
+        short_term_investments = get_metric(balance_sheet, "Short-term investments", period)
+        convertible_debt = get_metric(balance_sheet, "Convertible notes payable", period)
+        total_assets = get_metric(balance_sheet, "Total assets", period)
+        total_liabilities = get_metric(balance_sheet, "Total liabilities", period)
+
+        current_ratio = calculate_ratio(current_assets, current_liabilities)
+        working_capital = safe_subtract(current_assets, current_liabilities)
+        liquid_assets = safe_add(cash, short_term_investments)
+        convertible_debt_coverage = calculate_ratio(liquid_assets, convertible_debt)
+        liabilities_to_assets_ratio = percentage_ratio(total_liabilities, total_assets)
+
+        liquidity[period] = {
+            "current_ratio": current_ratio,
+            "working_capital": working_capital,
+            "liquid_assets": liquid_assets,
+            "convertible_debt": None if pd.isna(convertible_debt) else float(convertible_debt),
+            "convertible_debt_coverage": convertible_debt_coverage,
+            "liabilities_to_assets_ratio": liabilities_to_assets_ratio
+        }
+
+    return liquidity
