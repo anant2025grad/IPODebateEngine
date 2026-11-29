@@ -6,6 +6,8 @@ from parser import (
 from analysis import calculate_growth, calculate_profitability, calculate_cash_flow, calculate_liquidity
 import contextlib
 import io
+import json
+from evidence import build_evidence, export_evidence
 
 def main():
     file_path = "assets/Anthropic, PBC - 424(b)(4).html"
@@ -59,6 +61,15 @@ def main():
         liquidity_metrics = calculate_liquidity(balance_sheet)
         print("\n-- Liquidity Metrics --")
         print(liquidity_metrics)
+
+        evidence = build_evidence(
+            income_statement,
+            balance_sheet,
+            cash_flow
+        )
+
+        export_evidence(evidence, 'financial_evidence.json')
+        print('Financial evidence successfully exported to: ' + file_path)
 
     captured_text = output_buffer.getvalue()
 
