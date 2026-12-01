@@ -37,5 +37,46 @@ def inspect_document(file_path):
 
     return headings
 
+def inspect_anchor(file_path, section_name):
+    with open(file_path, 'r', encoding='UTF-8') as f:
+        soup = BeautifulSoup(f.read(), 'lxml')
+
+    links = soup.find_all('a', href=True)
+
+    for link in links:
+        text = link.get_text(' ', strip=True)
+
+        if text.upper() == section_name.upper():
+            href = link['href']
+
+            if not href.startswith('#'):
+                continue
+
+            anchor_id = href[1:]
+
+            target = soup.find(id = anchor_id)
+
+            if target is None:
+                target = soup.find('a', attrs={'name' : anchor_id})
+
+
+            print("Section:", text)
+            print("Hyperlink:", href)
+            print("Anchor ID:", anchor_id)
+
+            if target is not None:
+                print("Target tag:", target.name)
+                print("Target attributes:", target.attrs)
+                print("Target HTML:")
+                print(target.prettify()[:1500])
+
+                print("\nParent HTML:")
+                print(target.parent.prettify()[:1500])
+            else:
+                print("Anchor target not found")
+
+            print("-" * 60)
+
 if __name__ == '__main__':
     inspect_document('assets/Anthropic, PBC - 424(b)(4).html')
+    inspect_anchor('assets/Anthropic, PBC - 424(b)(4).html', 'RISK FACTORS')
