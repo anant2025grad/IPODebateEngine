@@ -77,6 +77,34 @@ def inspect_anchor(file_path, section_name):
 
             print("-" * 60)
 
+def discover_sections(file_path):
+    with open(file_path, 'r', encoding='UTF-8') as f:
+        soup = BeautifulSoup(f.read(), 'lxml')
+
+    fonts = soup.find_all('font', style=True)
+
+    sections = []
+
+    for font in fonts:
+        style = font.get('style', '')
+
+        if (
+            'font-size:20pt' in style
+            and 'font-weight:bold' in style
+            and 'Helvetica' in style
+        ):
+            text = font.get_text(' ', strip=True)
+
+            if text:
+                sections.append(text)
+
+    return sections
+
+
 if __name__ == '__main__':
-    inspect_document('assets/Anthropic, PBC - 424(b)(4).html')
-    inspect_anchor('assets/Anthropic, PBC - 424(b)(4).html', 'RISK FACTORS')
+  #  inspect_document('assets/Anthropic, PBC - 424(b)(4).html')
+  #  inspect_anchor('assets/Anthropic, PBC - 424(b)(4).html', 'RISK FACTORS')
+    sections = discover_sections('assets/Anthropic, PBC - 424(b)(4).html')
+
+    for i, section in enumerate(sections, start=1):
+      print(f'Section {i}. {section}')
