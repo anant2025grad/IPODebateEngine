@@ -1,3 +1,5 @@
+from operator import add
+
 from bs4 import BeautifulSoup
 import re
 
@@ -84,6 +86,9 @@ def discover_sections(file_path):
     fonts = soup.find_all('font', style=True)
 
     sections = []
+    processed_parents = set()
+
+
 
     for font in fonts:
         style = font.get('style', '')
@@ -93,7 +98,14 @@ def discover_sections(file_path):
             and 'font-weight:bold' in style
             and 'Helvetica' in style
         ):
-            text = font.get_text(' ', strip=True)
+            parent = font.parent
+            parent_id = id(parent)
+
+            if parent_id in processed_parents:
+                continue
+
+            text = parent.get_text(' ', strip=True)
+            processed_parents.add(parent_id)
 
             if text:
                 sections.append(text)
@@ -101,10 +113,12 @@ def discover_sections(file_path):
     return sections
 
 
-if __name__ == '__main__':
-  #  inspect_document('assets/Anthropic, PBC - 424(b)(4).html')
-  #  inspect_anchor('assets/Anthropic, PBC - 424(b)(4).html', 'RISK FACTORS')
-    sections = discover_sections('assets/Anthropic, PBC - 424(b)(4).html')
+if __name__ == "__main__":
+    file_path = "assets/Anthropic, PBC - 424(b)(4).html"
+
+    sections = discover_sections(file_path)
+
+    print(f"Total sections: {len(sections)}")
 
     for i, section in enumerate(sections, start=1):
-      print(f'Section {i}. {section}')
+        print(f"Section {i}. {section}")
