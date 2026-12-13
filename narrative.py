@@ -119,7 +119,8 @@ def discover_sections(file_path):
                 sections.append({
                     'heading': text,
                     'style': parse_style(parent.get('style', '')),
-                    'container_id': id(parent.parent)
+                    'container_id': id(parent.parent),
+                    'element': parent
                 })
 
     return sections
@@ -158,13 +159,16 @@ def merge_headings(sections):
                 if 22 <= distance <= 26:
                     previous["heading"] += " " + section["heading"]
                     previous["last_top"] = current_top
+                    previous['end_element'] = section["element"]
                     continue
 
         merged.append({
             "heading": section["heading"],
             "container_id": section["container_id"],
             "start_top": current_top,
-            "last_top": current_top
+            "last_top": current_top,
+            'start_element': section["element"],
+            'end_element': section["element"],
         })
 
     return merged
@@ -177,11 +181,28 @@ if __name__ == "__main__":
     sections = discover_sections(file_path)
     merged_sections = merge_headings(sections)
 
-
     print(f"Original headings: {len(sections)}")
     print(f"Merged headings: {len(merged_sections)}")
 
     for i, section in enumerate(merged_sections, start=1):
-        print(f"Section {i}. {section}")
+        print(f"Section {i}. {section['heading']}")
+
+    for section in merged_sections:
+        if (
+            section["heading"] == "Risk Factors"
+            or section["heading"].startswith("Management’s Discussion")
+        ):
+            print("\nHeading:", section["heading"])
+
+            print("Start element:")
+            print(section["start_element"].get_text(" ", strip=True))
+
+            print("End element:")
+            print(section["end_element"].get_text(" ", strip=True))
+
+            print(
+                "Same element:",
+                section["start_element"] is section["end_element"]
+            )
 
 
