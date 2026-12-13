@@ -1,0 +1,785 @@
+{
+    "metadata": {
+        "chunk_size": 500,
+        "chunk_overlap": 50,
+        "chunks_per_theme": 5,
+        "total_indexed_chunks": 317,
+        "selected_chunk_count": 29,
+        "selected_word_count": 14500
+    },
+    "themes": {
+        "revenue_growth": {
+            "keywords": [
+                "revenue",
+                "growth",
+                "customers",
+                "retention",
+                "demand",
+                "subscription",
+                "enterprise",
+                "sales"
+            ],
+            "chunk_count": 5,
+            "results": [
+                {
+                    "chunk_id": "risk_factors_033",
+                    "relevance_score": 13.2916,
+                    "matched_keywords": [
+                        "revenue",
+                        "growth",
+                        "customers",
+                        "retention",
+                        "demand",
+                        "enterprise",
+                        "sales"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_008",
+                    "relevance_score": 12.264,
+                    "matched_keywords": [
+                        "revenue",
+                        "growth",
+                        "customers",
+                        "subscription",
+                        "enterprise"
+                    ]
+                },
+                {
+                    "chunk_id": "business_005",
+                    "relevance_score": 12.0684,
+                    "matched_keywords": [
+                        "revenue",
+                        "growth",
+                        "customers",
+                        "retention",
+                        "demand",
+                        "enterprise"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_017",
+                    "relevance_score": 11.8171,
+                    "matched_keywords": [
+                        "revenue",
+                        "growth",
+                        "customers",
+                        "demand",
+                        "subscription",
+                        "enterprise"
+                    ]
+                },
+                {
+                    "chunk_id": "risk_factors_087",
+                    "relevance_score": 11.7915,
+                    "matched_keywords": [
+                        "customers",
+                        "demand",
+                        "enterprise",
+                        "sales"
+                    ]
+                }
+            ]
+        },
+        "profitability": {
+            "keywords": [
+                "profitability",
+                "margin",
+                "operating loss",
+                "expenses",
+                "operating income",
+                "efficiency"
+            ],
+            "chunk_count": 5,
+            "results": [
+                {
+                    "chunk_id": "management_discussion_005",
+                    "relevance_score": 9.9698,
+                    "matched_keywords": [
+                        "margin",
+                        "operating loss",
+                        "expenses",
+                        "operating income",
+                        "efficiency"
+                    ]
+                },
+                {
+                    "chunk_id": "business_005",
+                    "relevance_score": 9.8828,
+                    "matched_keywords": [
+                        "margin",
+                        "operating loss",
+                        "expenses",
+                        "operating income",
+                        "efficiency"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_030",
+                    "relevance_score": 8.6821,
+                    "matched_keywords": [
+                        "margin",
+                        "operating loss",
+                        "expenses",
+                        "operating income"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_034",
+                    "relevance_score": 6.5835,
+                    "matched_keywords": [
+                        "operating loss",
+                        "expenses",
+                        "operating income"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_035",
+                    "relevance_score": 5.4849,
+                    "matched_keywords": [
+                        "margin",
+                        "expenses",
+                        "operating income"
+                    ]
+                }
+            ]
+        },
+        "infrastructure": {
+            "keywords": [
+                "compute",
+                "infrastructure",
+                "data centers",
+                "capital expenditures",
+                "cloud",
+                "capacity",
+                "training",
+                "inference"
+            ],
+            "chunk_count": 5,
+            "results": [
+                {
+                    "chunk_id": "risk_factors_083",
+                    "relevance_score": 11.541,
+                    "matched_keywords": [
+                        "compute",
+                        "infrastructure",
+                        "capital expenditures",
+                        "capacity",
+                        "training"
+                    ]
+                },
+                {
+                    "chunk_id": "business_036",
+                    "relevance_score": 11.3969,
+                    "matched_keywords": [
+                        "compute",
+                        "infrastructure",
+                        "data centers",
+                        "cloud",
+                        "capacity"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_037",
+                    "relevance_score": 11.08,
+                    "matched_keywords": [
+                        "compute",
+                        "infrastructure",
+                        "capital expenditures",
+                        "capacity"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_006",
+                    "relevance_score": 10.9053,
+                    "matched_keywords": [
+                        "compute",
+                        "infrastructure",
+                        "data centers",
+                        "capital expenditures",
+                        "cloud",
+                        "capacity"
+                    ]
+                },
+                {
+                    "chunk_id": "business_013",
+                    "relevance_score": 10.663,
+                    "matched_keywords": [
+                        "compute",
+                        "infrastructure",
+                        "capacity",
+                        "training",
+                        "inference"
+                    ]
+                }
+            ]
+        },
+        "competition": {
+            "keywords": [
+                "competition",
+                "competitors",
+                "market share",
+                "competitive advantage",
+                "pricing",
+                "differentiation",
+                "open source"
+            ],
+            "chunk_count": 5,
+            "results": [
+                {
+                    "chunk_id": "risk_factors_050",
+                    "relevance_score": 6.7726,
+                    "matched_keywords": [
+                        "competition",
+                        "competitors",
+                        "pricing",
+                        "differentiation"
+                    ]
+                },
+                {
+                    "chunk_id": "risk_factors_032",
+                    "relevance_score": 5.1972,
+                    "matched_keywords": [
+                        "competition",
+                        "competitors",
+                        "differentiation"
+                    ]
+                },
+                {
+                    "chunk_id": "risk_factors_031",
+                    "relevance_score": 4.6931,
+                    "matched_keywords": [
+                        "competition",
+                        "competitors",
+                        "pricing",
+                        "differentiation"
+                    ]
+                },
+                {
+                    "chunk_id": "risk_factors_030",
+                    "relevance_score": 4.3863,
+                    "matched_keywords": [
+                        "competitors",
+                        "market share",
+                        "differentiation"
+                    ]
+                },
+                {
+                    "chunk_id": "risk_factors_080",
+                    "relevance_score": 4.3863,
+                    "matched_keywords": [
+                        "competition",
+                        "competitors",
+                        "pricing"
+                    ]
+                }
+            ]
+        },
+        "liquidity": {
+            "keywords": [
+                "liquidity",
+                "cash flow",
+                "cash equivalents",
+                "debt",
+                "financing",
+                "working capital",
+                "capital requirements"
+            ],
+            "chunk_count": 5,
+            "results": [
+                {
+                    "chunk_id": "management_discussion_049",
+                    "relevance_score": 7.1781,
+                    "matched_keywords": [
+                        "cash flow",
+                        "debt",
+                        "financing",
+                        "working capital"
+                    ]
+                },
+                {
+                    "chunk_id": "risk_factors_055",
+                    "relevance_score": 6.4849,
+                    "matched_keywords": [
+                        "liquidity",
+                        "debt",
+                        "financing",
+                        "working capital"
+                    ]
+                },
+                {
+                    "chunk_id": "risk_factors_028",
+                    "relevance_score": 5.4849,
+                    "matched_keywords": [
+                        "liquidity",
+                        "debt",
+                        "financing"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_038",
+                    "relevance_score": 5.0986,
+                    "matched_keywords": [
+                        "cash equivalents",
+                        "financing",
+                        "working capital",
+                        "capital requirements"
+                    ]
+                },
+                {
+                    "chunk_id": "management_discussion_055",
+                    "relevance_score": 5.0986,
+                    "matched_keywords": [
+                        "cash equivalents",
+                        "debt",
+                        "financing",
+                        "working capital"
+                    ]
+                }
+            ]
+        },
+        "valuation_and_dilution": {
+            "keywords": [
+                "valuation",
+                "dilution",
+                "shares outstanding",
+                "offering price",
+                "capitalization",
+                "convertible notes",
+                "stockholders"
+            ],
+            "chunk_count": 5,
+            "results": [
+                {
+                    "chunk_id": "dilution_002",
+                    "relevance_score": 8.2767,
+                    "matched_keywords": [
+                        "dilution",
+                        "offering price",
+                        "convertible notes",
+                        "stockholders"
+                    ]
+                },
+                {
+                    "chunk_id": "capitalization_001",
+                    "relevance_score": 6.4849,
+                    "matched_keywords": [
+                        "offering price",
+                        "capitalization",
+                        "convertible notes",
+                        "stockholders"
+                    ]
+                },
+                {
+                    "chunk_id": "dilution_001",
+                    "relevance_score": 6.4849,
+                    "matched_keywords": [
+                        "dilution",
+                        "offering price",
+                        "convertible notes",
+                        "stockholders"
+                    ]
+                },
+                {
+                    "chunk_id": "capitalization_002",
+                    "relevance_score": 6.0794,
+                    "matched_keywords": [
+                        "shares outstanding",
+                        "capitalization",
+                        "convertible notes",
+                        "stockholders"
+                    ]
+                },
+                {
+                    "chunk_id": "offering_002",
+                    "relevance_score": 5.0794,
+                    "matched_keywords": [
+                        "offering price",
+                        "capitalization",
+                        "stockholders"
+                    ]
+                }
+            ]
+        }
+    },
+    "selected_chunks": {
+        "risk_factors_033": {
+            "chunk_id": "risk_factors_033",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 14400,
+            "end_word": 14900,
+            "word_count": 500,
+            "content": "their offerings, improve performance, expand functionality, or reduce costs. Our ability to demonstrate differentiated value to potential customers may become more difficult as this competition intensifies, or as large technology companies bundle AI capabilities into existing products. If we continue to focus on enterprise customers, we may face longer sales cycles that demand significant upfront investment in enterprise sales teams and customer service. These sales efforts are costly and may not result in customer conversion. Even if we successfully attract new customers, we face significant challenges in retaining them. Many of our customer contracts allow customers to reduce usage or terminate with limited or no notice. Customers are not obligated to renew their subscriptions or contracts with us. Customer retention and usage levels may decline due to a number of factors, including: • dissatisfaction with the performance, reliability, safety, or accuracy of our AI models; • availability of competitive alternatives; • customers developing their own AI capabilities internally; • our models, platform, and applications reducing demand for our customers’ offerings or causing disruptions to their businesses, which could lead to reduced usage or customer attrition; • changes in customer budgets or strategic priorities regarding AI investment; • concerns about data privacy, security, or our data handling practices; • negative publicity regarding AI generally or our business specifically; • changes in the regulatory and legal landscape surrounding AI and our models, platform, and applications in particular; 50 Table of Contents • pricing changes or perception that our pricing is not competitive; and • general economic conditions or industry-specific downturns affecting our customers. Our ability to retain customers and drive expansion also depends on our continued investment in product development. The process of developing products and incorporating new technologies is complex and uncertain, and if we fail to accurately predict customers’ changing needs and emerging technological trends and opportunities, we may not be able to compete effectively and our business and ability to generate revenue could be adversely affected. As AI technology evolves rapidly, customers may perceive our models, platform, and applications as becoming outdated or may expect continuous improvements to model performance and capabilities. Even minor degradations in model performance or increases in response latency could cause customers to reduce usage or switch to competitors. If we are unable to retain existing customers or if our customers do not maintain their usage levels, our revenue and growth could be adversely affected. For additional discussion on product development, see the section titled “—Our success depends in large part on our ability to continue to develop the most advanced and capable AI models, and any failure to do so could adversely affect our business.” Some of our enterprise customers may have the financial resources, technical capabilities, and access to the talent and compute necessary to develop and deploy proprietary AI models, and may reduce or cease usage of our models, platform, and applications as their internal AI capabilities mature, even where they initially adopted our offerings as a foundation for their AI strategy.",
+            "themes": [
+                "revenue_growth"
+            ]
+        },
+        "management_discussion_008": {
+            "chunk_id": "management_discussion_008",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 3150,
+            "end_word": 3650,
+            "word_count": 500,
+            "content": "to incremental pay-for-intelligence revenue. A growing number of enterprise customers agree to non-cancelable annual or multi-year contracts with minimum spend commitments in exchange for a committed price list. These contracts result primarily in consumption-based revenue. Consumption-based revenue increased from $288 million, or 75% of total revenue, for the year ended December 31, 2024, to $3.8 billion, or 83% of total revenue, for the year ended December 31, 2025, to $26.3 billion , or 79% of total revenue, for the nine months ended September 30, 2026 . Subscription-based revenue increased from $98 million, or 25% of total revenue, to $789 million, or 17% of total revenue, to $6.9 billion , or 21% of total revenue, over the same periods. The larger dollar increase in consumption-based revenue reflects the growth in customers with $100,000 or more of revenue on a TTM basis. For 2023, our revenue of $41 million was substantially all consumption-based, reflecting our early operations. We expect consumption-based revenue to continue to represent the substantial majority of total revenue for the foreseeable future. Our recent growth may reflect early-stage adoption dynamics, the nascency of the AI market, and rapid initial customer expansion that may not be sustainable over time. We expect our revenue growth rate to decline over time, and it may decline significantly and more rapidly than we anticipate as our revenue base increases and as the market matures. Our Customers and Approach to Claude Diffusion Our Customers We serve enterprises of all sizes and across industries, in nearly every region of the world. Organizations that use Claude range from the world’s largest enterprises to AI-native startups, research institutions, and mission- driven organizations working on some of the world’s most consequential problems. Customers realize value from Claude in three primary ways: more productive employees, faster processes, and embedded intelligence in their products. As enterprise customers push Claude into increasingly complex workflows, we engage with them to understand their evolving requirements, which helps shape our product roadmap. This feedback loop deepens customer relationships with each release and makes Claude more capable for all customers. Software developers have been core to our strategy: they are simultaneously the architects of applications built on our platform, and they encode their workflows and institutional knowledge into Claude-powered agents. Developers have been our earliest adopters and often most discerning users: they apply models to unanticipated use cases quickly and surface the edge cases that sharpen each successive version of a Claude model. Claude Code is now embedded in software development workflows across major organizations, with these relationships often beginning with individual engineers who recognized the value of autonomous coding agents and accelerated adoption across their enterprises. The same intelligence and capabilities we deliver to enterprises are also valuable to prosumers in their personal endeavors. These users provide strategic value as a top-of-funnel engine for our enterprise business— individuals who utilize Claude for their personal work and then champion it inside their organizations. We are seeing broad-based growth across customer use cases, from software development to",
+            "themes": [
+                "revenue_growth"
+            ]
+        },
+        "business_005": {
+            "chunk_id": "business_005",
+            "section": "business",
+            "heading": "Business",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 1800,
+            "end_word": 2300,
+            "word_count": 500,
+            "content": "strengths that allow us to build and scale efficiently: • Rapid Revenue Growth. Our enterprise strategy is designed to drive durable customer adoption by embedding Claude directly into business-critical workflows and enabling the development of products built on Claude. We believe that enterprise customers achieve a compelling return on investment from Claude, as agentic workflows can drive both top-line growth and efficiency. This enables us to expand quickly with customers, as demonstrated by our Net Revenue Retention of approximately 900% as of September 30, 2026. • Compute Efficiency . Our compute efficiency drives more intelligence from research and model development, and we believe this approach can support more customer and internal usage of Claude for the same amount of compute compared to other approaches. Our compute efficiency is demonstrated by revenue that grew 1,127% year over year for the three months ended September 30, 2026, compared to compute and infrastructure expenses that grew 382% during the same period. • Operating Efficiency . Our operating efficiency, derived from our high talent density, our efficient go- to-market, and how extensively our teams leverage Claude in their work, enables us to scale with a smaller team relative to other large enterprise technology companies. Our operating efficiency is demonstrated by TTM revenue per employee of over $6.6 million as of September 30, 2026, compared to $1.4 million as of September 30, 2025. Our financial results reflect continued growth alongside ongoing investment in frontier intelligence, as demonstrated below: • Our revenue was $17.0 billion for the three months ended September 30, 2026, up from $1.4 billion for the three months ended September 30, 2025. • Our operating margin was (3)% and operating loss was $567 million for the three months ended September 30, 2026, compared to an operating margin of (224)% and operating loss of $3.1 billion for the three months ended September 30, 2025. • The combination of our revenue growth, compute efficiency, and operating efficiency has resulted in an Adjusted Operating Margin of 15% and Adjusted Operating Income of $2.5 billion for the three months ended September 30, 2026, compared to an Adjusted Operating Margin of (93)% and Adjusted Operating Loss of $1.3 billion for the three months ended September 30, 2025. The demonstrated growth, scale, and efficiency of our financial model help us to continue making significant long-term investments to build at the frontier responsibly. Our business trajectory and financial profile have enabled us to access capital and secure compute from investors and partners. As of September 30, 2026, we had raised an aggregate of $141.1 billion of capital and had cash and cash equivalents of $95.6 billion and short- term investments of $36.3 billion . Long-term investments come with risks, as we must predict compute needs multiple years into the future. However, we believe our compute efficiency positions us to amplify returns if demand is greater than our forecast and can provide financial resilience if demand is lower or arrives later than we anticipate. Our Self-Reinforcing Loops Our scale and growth",
+            "themes": [
+                "revenue_growth",
+                "profitability"
+            ]
+        },
+        "management_discussion_017": {
+            "chunk_id": "management_discussion_017",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 7200,
+            "end_word": 7700,
+            "word_count": 500,
+            "content": "or other nonprofit organization, and we match those donations with shares of our Class N common stock. In the same way the Company Purpose defines how we direct our work as an organization, our donation matching program reflects a parallel commitment by our employees to direct the personal financial value created by that work toward the public good. We view our donation matching program as a meaningful expression of the Company Purpose and a reflection of the values that define our culture. In addition, our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to philanthropic causes, separate from and not eligible for our donation matching program. Decisions we make to advance our public benefit initiatives may, in any given period, reduce our revenue, increase our expenses, lower our Adjusted Operating Margin, contribute to dilution, and reduce our profitability on a per share basis relative to what we would otherwise report. Our public benefit-related expenses, which currently consist primarily of charitable donations under our donation matching program, were not significant before the three months ended September 30, 2026 . For the nine months ended September 30, 2026, expenses related to our donation matching program were $2.1 billion, representing approximately 6% of our total operating expenses for that period. However, we expect the cadence and magnitude of resources 150 Table of Contents directed toward our public benefit initiatives to increase in future periods and remain a factor affecting our results of operations. Components of Results of Operations Revenue We generate revenue as customers use Claude through our platform and applications, including Claude Code, Claude Cowork, and vertical solutions for key industries. Claude is powered by our proprietary Claude model family, a set of frontier models, each with varying levels of capability, cost, and speed. Enterprise customers access our intelligence service directly from us or through CSP marketplaces, where we maintain direct contractual relationships with our customers. Depending on the model, platform, or applications chosen by our customers, they enter into pay-for- intelligence pricing, subscription-based pricing, or both. A growing number of enterprise customers agree to annual or multi-year contracts with minimum spend commitments. Revenue is recognized when customers use our intelligence service, based on the quantity of tokens consumed. Subscriptions are generally prepaid on a monthly or annual basis, and are subject to usage limits that reset over short periods, which results in revenue being recognized on a ratable basis over the subscription period, which is generally 12 months or less. We expect our revenue growth rate to decline over time and to fluctuate from period to period. Revenue growth in any period may be affected by customer usage patterns, customer adoption, the deployment of our models, platform, and applications, the pricing of our offerings, the timing and success of new model and product releases, measures we decide to implement to safely deploy new capabilities, our ability to continue meeting customer requirements, and other factors affecting demand for our models, platform, and applications, including those described in",
+            "themes": [
+                "revenue_growth"
+            ]
+        },
+        "risk_factors_087": {
+            "chunk_id": "risk_factors_087",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 38700,
+            "end_word": 39200,
+            "word_count": 500,
+            "content": "systems. Any inability on our part to provide such logs at the level of granularity customers require could limit adoption of our agentic offerings by enterprises or result in customer attrition. If we are unable to deliver models, platforms, and applications that satisfy these enterprise-grade requirements, or if we experience outages, performance degradation, security incidents, or other operational failures, our ability to retain and expand with enterprise customers could be adversely affected. In particular, as we deploy our Virtual Collaborators, like Claude Code and Claude Cowork, within enterprise environments, these systems will require broad permissions and deep integrations with customers’ internal tools, data, and workflows in order to operate effectively. The scope of access required for extended autonomous operation within enterprise environments increases the potential consequences of any security incident, unauthorized action, or system error, and customers may be reluctant to grant the level of access necessary for these systems to operate as designed if they are unable to satisfy themselves regarding the security, reliability, and controllability of such systems. Our sales efforts targeted at enterprise customers also involve risks and challenges that may not be present, or that are present to a lesser extent, with sales to individuals or smaller organizations. These customers typically have longer decision-making cycles, require greater security, functionality, and scalability, expect a broader range of services, demand that providers take on a larger share of risks, require higher levels of customer service and support, and expect greater payment flexibility from vendors. We are often required to spend significant time and resources to familiarize potential customers with the value proposition of our models, platform, and applications, and this process can take substantially longer with enterprise customers. Enterprises may also require extensive customization, integration support, and vendor evaluations and demand more features than we currently offer or than we can deliver within their expected timeframes, including enterprise-grade functionality such as audit logs, compliance features, security controls, and monitoring tools, which may require us to make additional investments in product development or services capabilities, before committing to a purchase. As a result of these factors, sales opportunities with enterprises require us to devote greater sales and administrative support and professional services resources to each such enterprise customer, which increases our costs, lengthens our sales cycle, and diverts our sales and customer service resources to a smaller number of enterprise customers. We may spend substantial time, effort, and money in our sales efforts without successfully producing any sales. In addition, many enterprise customers procure and deploy our models, platform, and applications through third-party CSP marketplaces, which can introduce additional complexity into the sales and deployment process, including reliance on the CSPs’ procurement, security, and billing workflows and coordination with multiple counterparties. As a result, our ability to attract, retain, and expand relationships with enterprise customers may also depend in part on factors outside of our direct control, including the policies, priorities, and operational requirements of such CSPs. A number of factors influence the length and variability of our sales",
+            "themes": [
+                "revenue_growth"
+            ]
+        },
+        "management_discussion_005": {
+            "chunk_id": "management_discussion_005",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 1800,
+            "end_word": 2300,
+            "word_count": 500,
+            "content": "December 31, 2024. From September 30, 2025 to September 30, 2026, TTM revenue increased approximately 1,200 % while headcount increased approximately 170 % , driving TTM revenue per employee from $1.4 million to over $6.6 million , a reflection of extraordinary talent density and a culture built to compound it . Our go-to-market model reflects this as well—intelligence-led growth and broad distribution partnerships enable us to rapidly expand customer adoption and revenue without being limited by the rate at which we can grow our sales and marketing organization, resulting in greater sales efficiency as compared to typical enterprise technology companies. Our revenue was $33.2 billion for the nine months ended September 30, 2026 , up from $2.5 billion for the nine months ended September 30, 2025 . Our operating loss was $1.3 billion for the nine months ended September 30, 2026 , down from $5.2 billion for the nine months ended September 30, 2025 . The result of our revenue growth, compute efficiency, and operating efficiency has been a significant improvement in Adjusted Operating Income, which was $4.1 billion for the nine months ended September 30, 2026 , up from an Adjusted Operating Loss of $3.1 billion for the nine months ended September 30, 2025 . We expect operating margin and Adjusted Operating Margin to fluctuate over time, particularly in periods when substantial incremental compute is delivered to us and we incur the associated expenses. See the section titled “—Non-GAAP Financial Measures” for a description of and information about Adjusted Operating Income (Loss) and Adjusted Operating Margin, as well as a reconciliation of these measures to the most directly comparable financial measures calculated in accordance with GAAP. Our operating loss was $567 million for the three months ended September 30, 2026 , compared to an operating income of $974 million for the three months ended June 30, 2026 , primarily driven by $5.0 billion of compute under short-term commitments, which currently costs significantly more than comparable compute procured under our multi-year commitments, and $2.0 billion of non-cash charges related to our donation matching program. Adjusted Operating Income increased for the three months ended September 30, 2026 to $2.5 billion compared to $2.2 billion for the three months ended June 30, 2026 , while Adjusted Operating Margin decreased from 19% fo r the three months ended June 30, 2026 to 15% for the three months ended September 30, 2026 , primarily driven by the $5.0 billion of short-term compute noted above. 143 Table of Contents Compute Investments Investing in compute is a prerequisite for long-term growth. We invest in compute for research, model development, serving customers, and internal usage of Claude. Our commercial traction, research progress, and the scale of the opportunity ahead give us the conviction to continue investing aggressively in compute. An increasing portion of these investments relates to building out our own compute and infrastructure and vertically integrating across the compute supply chain to secure long-term compute at the scale required for frontier model development. These investments take",
+            "themes": [
+                "profitability"
+            ]
+        },
+        "management_discussion_030": {
+            "chunk_id": "management_discussion_030",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 13050,
+            "end_word": 13550,
+            "word_count": 500,
+            "content": "the most directly comparable measures prepared in accordance with GAAP. We encourage investors and others to review our business, financial condition, and results of operations in their entirety, not to rely on any single financial measure, and to view our non-GAAP financial measures in conjunction with their respective most directly comparable financial measures calculated in accordance with GAAP, as well as our consolidated financial statements and accompanying notes included elsewhere in this prospectus. Adjusted Operating Income (Loss) and Adjusted Operating Margin We define Adjusted Operating Income (Loss) as operating loss excluding (i) stock-based compensation expense, (ii) non-cash charitable contributions, and (iii) the Bartz settlement. We define Adjusted Operating Margin as Adjusted Operating Income (Loss) divided by revenue. A reconciliation of our Adjusted Operating Income (Loss) and Adjusted Operating Margin to operating loss and operating margin, the most directly comparable GAAP financial measures, respectively, is presented below: Year Ended December 31, Nine Months Ended September 30, (in millions, except for percentages) 2023 2024 2025 2025 2026 Operating loss $ (551) $ (2,980) $ (8,060) $ (5,224) $ (1,260) Stock-based compensation expense 29 192 1,165 591 3,255 Non-cash charitable contributions (1) — — 541 — 2,086 Bartz settlement (2) — — 1,500 1,500 — Adjusted Operating Income (Loss) $ (522) $ (2,788) $ (4,854) $ (3,133) $ 4,081 Revenue $ 41 $ 386 $ 4,585 $ 2,545 $ 33,242 Operating margin (1,344) % (772) % (176) % (205) % (4) % Adjusted Operating Margin (1,273) % (722) % (106) % (123) % 12 % ______________ (1) Relates to non-cash charges from our donation matching program settled in shares of our Class N common stock, the amount and value of which is linked to employee equity awards and recorded in other operating and administrative expenses. (2) Excluded from our calculation of Adjusted Operating Income (Loss) as it is not indicative of ongoing operations. Adjusted Net Income (Loss) We define Adjusted Net Income (Loss) as net loss excluding (i) stock-based compensation expense, (ii) non- cash charitable contributions, (iii) the Bartz settlement, (iv) the change in fair value of convertible notes, derivative liabilities, and SAFEs, (v) the change in fair value of certain mark-to-market financial instruments, and (vi) the related income tax effects of these adjustments. 163 Table of Contents A reconciliation of Adjusted Net Income (Loss) to net loss, the most directly comparable GAAP financial measure, is presented below: Year Ended December 31, Nine Months Ended September 30, (in millions) 2023 2024 2025 2025 2026 Net loss (1) $ (1,531) $ (8,309) $ (41,965) $ (25,107) $ (104,039) Stock-based compensation expense 29 192 1,165 591 3,255 Non-cash charitable contributions (2) — — 541 — 2,086 Bartz settlement (3) — — 1,500 1,500 — Change in fair value of convertible notes, derivative liabilities, and SAFEs 1,045 5,434 34,308 20,107 94,324 Change in fair value of certain mark-to-market financial instruments — — 3 — 10,277 Income tax effects and adjustments (4) — — (7) (2) (312) Adjusted Net Income (Loss) $ (457) $ (2,683) $ (4,455)",
+            "themes": [
+                "profitability"
+            ]
+        },
+        "management_discussion_034": {
+            "chunk_id": "management_discussion_034",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 14850,
+            "end_word": 15350,
+            "word_count": 500,
+            "content": "of the quarters presented, with the most significant increases observed in the three months ended March 31, 2026 and June 30, 2026 . The increases were primarily driven by fees paid to channel partners, reflecting the growth of our business, and increased marketing and advertising expenses, driven by higher media spend to support product launches. Sales, marketing, and partnerships expenses as a percentage of revenue decreased from 22% for the three months ended March 31, 2026 to 14% for the three months ended September 30, 2026 , primarily driven by a decrease in revenue generated from sales through channel partners as a percentage of total revenue and changes in the terms of our channel partner distribution arrangements. Other Operating and Administrative Other operating and administrative expenses increased over the quarters presented, other than in the three months ended March 31, 2026, which reflected lower donation matching program charges than in the three months ended December 31, 2025. The overall increase reflected vendor costs related to data quality and performance evaluation services, information technology and cloud software costs, payment processing and platform fees, and professional services costs as our business scaled. The increases in the three months ended December 31, 2025 and September 30, 2026 were primarily driven by non-cash charges related to our donation matching program. Operating Income (Loss) Our operating loss widened in the three months ended June 30, 2025, primarily driven by the delivery of additional committed compute under our CSP arrangements, the associated expenses of which increased by more in dollars than our revenue in the period, and in the three months ended September 30, 2025, which included the Bartz settlement. Our operating loss narrowed in the three months ended December 31, 2025 and March 31, 2026, and we generated operating income of $1.0 billion for the three months ended June 30, 2026 , as revenue growth outpaced the growth in total operating expenses. We incurred an operating loss of $567 million for the three months ended September 30, 2026 , primarily driven by $5.0 billion of compute under 167 Table of Contents short-term commitments and $2.0 billion of non-cash charges related to our donation matching program. We expect our operating results to continue to fluctuate from quarter to quarter, particularly as the amount of incremental compute we receive, and the associated expenses we incur, may vary from period to period. Interest Income Interest income increased sequentially in each of the quarters presented, from $51 million for the three months ended March 31, 2025 to $1.2 billion for the three months ended September 30, 2026 , primarily driven by higher average cash and cash equivalents and short-term investments balances. Change in Fair Value of Convertible Notes, Derivative Liabilities, and SAFEs Changes in the fair value of our convertible notes, derivative liabilities, and SAFEs resulted in expense in each of the quarters presented, primarily driven by increases in the fair value of our outstanding convertible promissory notes resulting from increases in our enterprise valuation during each period. The",
+            "themes": [
+                "profitability"
+            ]
+        },
+        "management_discussion_035": {
+            "chunk_id": "management_discussion_035",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 15300,
+            "end_word": 15800,
+            "word_count": 500,
+            "content": "Liabilities, and SAFEs Changes in the fair value of our convertible notes, derivative liabilities, and SAFEs resulted in expense in each of the quarters presented, primarily driven by increases in the fair value of our outstanding convertible promissory notes resulting from increases in our enterprise valuation during each period. The expense was largest in the three months ended June 30, 2026 , reflecting the increase in our enterprise valuation in connection with our Series H financing. We will continue to recognize changes in fair value until these instruments are converted into equity, repaid, or otherwise settled. See Note 4 and Note 9 to our consolidated financial statements included elsewhere in this prospectus. Other Income (Expense), Net Other income (expense), net was not material for the quarters presented prior to 2026. Other income (expense), net of $(309) million , $(8.4) billion , and $(1.6) billion for the three months ended March 31, 2026 , June 30, 2026 , and September 30, 2026 , respectively, was primarily driven by the initial fair value recognition and subsequent change in fair value of the assets and liabilities recognized under the partner financing arrangements. See Note 4 to our consolidated financial statements included elsewhere in this prospectus. Provision for Income Taxes Provision for income taxes was not material for the quarters presented prior to the three months ended September 30, 2026 . Provision for income taxes increased to $396 million for the three months ended September 30, 2026 , primarily driven by higher U.S. state income taxes and higher foreign income taxes driven by increased taxable income in non-U.S. jurisdictions. Quarterly Adjusted Operating Income (Loss) and Adjusted Operating Margin Three Months Ended (in millions, except for percentages) March 31, 2025 June 30, 2025 September 30, 2025 December 31, 2025 March 31, 2026 June 30, 2026 September 30, 2026 Operating income (loss) $ (935) $ (1,200) $ (3,089) $ (2,836) $ (1,667) $ 974 $ (567) Stock-based compensation expense 105 181 305 574 924 1,261 1,070 Non-cash charitable contributions (1) — — — 541 126 — 1,960 Bartz settlement (2) — — 1,500 — — — — Adjusted Operating Income (Loss) $ (830) $ (1,019) $ (1,284) $ (1,721) $ (617) $ 2,235 $ 2,463 Revenue $ 376 $ 787 $ 1,382 $ 2,040 $ 4,731 $ 11,555 $ 16,956 Operating margin (249) % (152) % (224) % (139) % (35) % 8 % (3) % Adjusted Operating Margin (221) % (129) % (93) % (84) % (13) % 19 % 15 % ______________ (1) Relates to non-cash charges from our donation matching program settled in shares of our Class N common stock, the amount and value of which is linked to employee equity awards and recorded in other operating and administrative expenses. (2) Excluded from our calculation of Adjusted Operating Income (Loss) as it is not indicative of ongoing operations. 168 Table of Contents Quarterly Adjusted Net Income (Loss) Three Months Ended (in millions) March 31, 2025 June 30, 2025 September 30, 2025 December 31,",
+            "themes": [
+                "profitability"
+            ]
+        },
+        "risk_factors_083": {
+            "chunk_id": "risk_factors_083",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 36900,
+            "end_word": 37400,
+            "word_count": 500,
+            "content": "that facilities may not perform as 80 Table of Contents specified or achieve expected reliability or efficiency levels. Certain of our arrangements are also subject to conditions precedent that must be satisfied before construction can commence, and completion guarantees that may terminate upon a lender foreclosure before construction is complete, leaving us without contractual recourse to compel completion. Certain of these arrangements also depend on the continued performance of credit support provided by a third party that is also a competitor, the loss or impairment of which could jeopardize the underlying arrangements. Such credit support provided to third-party data center developers or hardware providers, from which we derive no direct contractual rights or obligations, may also affect the availability and cost of data center capacity and hardware generally. Additionally, new tariffs or import fees enacted after the effective date of certain arrangements may be passed through to us as additional costs. Any delay in or limitation on the amount of compute delivered to us could adversely affect our business. The capital-intensive and long-term nature of leasing and equipping data center capacity creates financial risk, as large upfront investments and long-term payment commitments must be made months before facilities become fully operational. If our compute requirements or technology needs change, we may find ourselves with leased or dedicated infrastructure that is poorly suited to our actual needs, and technological changes in AI hardware or training methodologies could render such infrastructure less efficient than newer alternatives. Unlike CSP arrangements where compute can be adjusted relatively dynamically, long-term leases, reserved compute, and dedicated infrastructure investments are much less flexible and create long-term financial obligations regardless of whether the capacity continues to meet our needs. For example, certain of our dedicated power and data center infrastructure arrangements have initial terms of 20 years with annual escalators and include take-or-pay compute payment obligations and uncapped fuel cost pass-throughs that apply for the duration of the term regardless of actual utilization. Our increasing efforts to build out our compute and infrastructure require substantial capital expenditures and are changing the cash flow profile of our business. Whereas the compute purchased through our CSP arrangements is generally paid as the compute becomes available to us, we expect an increasing portion of our compute and infrastructure investment to take the form of capital expenditures and other commitments, including lease obligations, that require significant upfront payments well in advance of the related compute becoming operational. Our existing commitments are substantial, and we expect our capital expenditures to increase significantly as we continue to expand our compute and infrastructure build-out. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources” for more information. As a result, we expect these investments to result in significant net cash used in operating and investing activities for the foreseeable future, and our net cash used in these activities may increase regardless of whether our financial performance improves. The magnitude and timing of these investments are inherently uncertain",
+            "themes": [
+                "infrastructure"
+            ]
+        },
+        "business_036": {
+            "chunk_id": "business_036",
+            "section": "business",
+            "heading": "Business",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 15750,
+            "end_word": 16250,
+            "word_count": 500,
+            "content": "as well as the opportunity to collaborate directly with AMD through a multi-year engineering collaboration. • We can onboard new chip platforms in a fraction of the time it once took. Historically, bringing a new chip platform into production required intense engineering effort over many months. By leveraging Claude, our engineering teams can now bring new chip platforms into production more quickly. This speed and efficiency also rely on the robust foundation we have already built across multiple chip families, including a proprietary orchestration layer designed to seamlessly test and measure performance against our actual workloads. As a result, we are able to adopt new accelerators as they 213 Table of Contents become available, expanding our access to compute capacity while reducing our dependence on any single hardware provider. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations —Liquidity and Capital Resources—Contractual Obligations—Infrastructure Service Arrangements” for more information regarding the terms of these arrangements. Our Data Center Strategy Historically, we purchased compute under fixed-time agreements. As our compute requirements have scaled, we have transitioned to a hybrid model in which, in addition to purchasing compute as a cloud service, we also procure specialized accelerators directly and operate this hardware in dedicated data center facilities leased and operated on our behalf, to our specification. We refer to this additional source of compute as Anthropic Direct. This transition is driven in part by the scale of our compute requirements as well as the potential long-term economic advantages of direct infrastructure leasing and hosting. Our first data center facility became operational this year. Anthropic Direct also lets us separate our commitment to data center capacity from our commitment to the accelerators deployed inside it. Because data centers require longer lead times but represent a smaller fraction of total compute costs, this approach enables us to secure data center capacity early while deferring larger accelerator investments until our specific compute needs are more certain. Our data center infrastructure strategy includes several contractual arrangements that, taken together, form a new source of compute to supplement the capacity we procure from our CSPs. Such arrangements include the following: • Compute Infrastructure Equipment. We procure specialized accelerators and associated components, including CPUs and high-bandwidth memory, through master equipment leases, including the 2026 Lease Arrangement, pursuant to which we receive such hardware for deployment in dedicated data center facilities operated by others on our behalf. See the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources— Contractual Obligations—Infrastructure Equipment Leases” for more information regarding the terms of these leases. • Data Centers. In certain of our data center infrastructure arrangements, third-party partners procure the underlying real estate, power, and data center facilities, while we lease capacity in those facilities and contract with specialized third-party operators for ongoing facility management. For example, we have entered into a colocation and services agreement with Fluidstack USA I Inc. (“Fluidstack”), under which Fluidstack provides data center development and operations",
+            "themes": [
+                "infrastructure"
+            ]
+        },
+        "management_discussion_037": {
+            "chunk_id": "management_discussion_037",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 16200,
+            "end_word": 16700,
+            "word_count": 500,
+            "content": "equivalents consist of cash held in checking and interest-bearing accounts, money market funds, and other highly liquid investments with original maturities of three months or less from the date of purchase. We have generated losses from our operations, as reflected in our accumulated deficit of $156.2 billion , which includes $135.1 billion related to changes in the fair value of our convertible notes driven by increases in our enterprise valuation and derivative liabilities since 2023, including $94.3 billion during the nine months ended September 30, 2026 . Additionally, we have generated negative cash flows from operating and investing activities in 2023, 2024, and 2025, driven by ongoing expenditures to support business growth including investments to secure access to more compute and infrastructure capacity. We generated positive cash flows from operating activities of $6.6 billion for the nine months ended September 30, 2026 . We continue to invest in our own data center infrastructure and enter into compute and infrastructure capacity arrangements to support anticipated demand for our intelligence service. Given the long lead times between contracting for, purchasing, or leasing compute and that compute becoming available to serve workloads, we secure these arrangements well in advance of anticipated demand. To secure certain data center development projects, which require significant capital commitments in advance of deployment, we have in some cases relied, and expect to continue to rely, on arrangements with financing sources or partners who guarantee the lease 169 Table of Contents obligations to support the development of data center capacity that is expected to host such partners’ chips or computing infrastructure. Our ability to expand compute and infrastructure capacity through these arrangements in the future may depend on the continued willingness and ability of a limited number of CSPs, partners, and financing sources to enter into and perform under such arrangements. In some cases, we may also make payments in advance of the delivery of the equipment or infrastructure. We anticipate making significant and increased investments for the foreseeable future, including for owned or leased compute and infrastructure in advance of delivery. These investments help ensure we have the technological resources to maintain and expand our position at the frontier of AI. Our increasing efforts to build out our compute and infrastructure require substantial capital expenditures and are changing the cash flow profile of our business. Whereas the compute purchased through our CSP arrangements is generally paid for as the compute becomes available to us, we expect an increasing portion of our compute and infrastructure investment to take the form of capital expenditures and other commitments, including lease obligations, that require significant upfront payments well in advance of the related compute becoming operational. We expect our capital expenditures to increase significantly as we expand our build-out, and we expect these investments to result in significant net cash used in operating and investing activities for the foreseeable future. Our net cash used in these activities may increase regardless of whether our financial performance improves. The magnitude and timing of these",
+            "themes": [
+                "infrastructure"
+            ]
+        },
+        "management_discussion_006": {
+            "chunk_id": "management_discussion_006",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 2250,
+            "end_word": 2750,
+            "word_count": 500,
+            "content": "opportunity ahead give us the conviction to continue investing aggressively in compute. An increasing portion of these investments relates to building out our own compute and infrastructure and vertically integrating across the compute supply chain to secure long-term compute at the scale required for frontier model development. These investments take the form of capital expenditures and other commitments, including lease obligations, that we incur well in advance of the related compute becoming operational and generating revenue. As a result, we expect this build-out to change the cash flow profile of our business and to be a significant use of net cash in operating and investing activities for the foreseeable future. See the section titled “—Liquidity and Capital Resources” for more information. In addition, as our compute needs have grown substantially, we are shifting from sourcing compute solely through fixed-term cloud agreements to a hybrid model that also includes leasing chips directly and hosting them in dedicated facilities operated on our behalf. We refer to this additional source of compute as Anthropic Direct, which helps to address our scaling compute requirements and we believe will provide long-term economic advantages. Anthropic Direct represents a more flexible use of capital by allowing us to separate our commitments for data center capacity from our commitments for the compute infrastructure deployed inside them. Because data centers require longer lead times but represent a smaller fraction of total compute costs, this approach enables us to secure data center capacity early while deferring larger accelerator investments until our specific compute needs are more certain. As of and subsequent to September 30, 2026, we have entered into purchase commitments and lease agreements, including short-term commitments, as well as leases not yet commenced, with an aggregate committed spend of approximately $900.9 billion . These commitments include approximately $451.6 billion expected to be incurred before December 31, 2030, and substantially all of the remainder is expected to be incurred between 2031 and 2045. Approximately $70.7 billion of these commitments are due in the 12 months following September 30, 2026. A significant portion of this total committed spend relates to Anthropic Direct, and we expect it to represent a growing share of our compute investments over time. The flexibility from Anthropic Direct allows us to backfill the short-term compute we procure during periods of high demand with more cost-effective, long-term compute as our dedicated infrastructure comes online. We intend to fund these investments through the revenue we generate and the capital that we raise. As of September 30, 2026 , and prior to taking into account the net proceeds to us from this offering and the concurrent private placement, we had $146.6 billion of liquidity, consisting of $95.6 billion of cash and cash equivalents, $36.3 billion of short-term investments, and $14.8 billion of availability under our A&R Credit Facility (as defined below). We also maintain significant funding support from our strategic partners, including up to $77.0 billion in available financing capacity under our NPAs and up to $5.0 billion in equity",
+            "themes": [
+                "infrastructure"
+            ]
+        },
+        "business_013": {
+            "chunk_id": "business_013",
+            "section": "business",
+            "heading": "Business",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 5400,
+            "end_word": 5900,
+            "word_count": 500,
+            "content": "demonstration that a given improvement holds as models increase in size, not merely that it performs well at reduced scale. Frontier training runs are planned, scheduled capital deployments with known inputs and rigorous inclusion criteria. The result is a repeatable process for converting research investment into capability gains, while managing the risks inherent to frontier training runs. • Our Post-training Investment Is Purpose-Built for Agentic Capabilities . Post-training has grown from a finishing step into a major research investment, reflecting the market shift from assistants to agents. This is where our models hone their ability to write code, use tools, follow instructions, and operate 196 Table of Contents software on a user’s behalf. We train against complete, realistic tasks whose complexity reflects real professional work. • Our Safety Research Is a Commercial Benefit . As models take on agentic roles with access to critical business systems, trust and reliability are paramount. And as capabilities increase, the ability to operate safely becomes one of the key determining factors for commercial viability. Models that are well-aligned are better at following a user’s instructions—for example, they avoid taking potentially destructive actions without fully understanding user intent. They are also more robust against attacks such as prompt injection, where malicious actors attempt to hijack the model by feeding it illicit instructions. Our work on alignment, interpretability research, safeguards, and red-teaming, as well as the use of external reviewers who can assess our safety practices, helps us create safer, more reliable models, and therefore positions us to meet our customers’ rigorous requirements. Safety and capability research are integrated, which enables us to deliver the trust and performance required for enterprise workflows. Our Approach to Compute Our approach to compute starts with training models that are designed to be more capable and run more efficiently on any given type of compute. Our ability to build more capable models and serve them more efficiently reflects the compounding returns of an iterative cycle between our pre-training, post-training, and inference research, all of which is enabled by our fungible compute pool. Pre- and post-training research produces proprietary compute multipliers that make our models more capable. Research and inference engineering drive sustained reductions in the compute required to serve those models. In addition to enabling more capable and efficient models, our multi-chip compute architecture across AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs allows us to orchestrate workloads to optimize for price and performance. We have years of experience effectively training and running our models across multiple chip families, which we believe is differentiated and difficult to replicate. This foundation, paired with Claude’s increasing understanding of chip and model architectures, allows us to onboard new chip platforms in a fraction of the time this once required. Our compute pool is fungible by design. We have made substantial engineering investments to build the internal orchestration, scheduling, and capacity management systems that allow accelerator capacity, regardless of provider, chip architecture, or physical location, to be directed across workloads. The same infrastructure",
+            "themes": [
+                "infrastructure"
+            ]
+        },
+        "risk_factors_050": {
+            "chunk_id": "risk_factors_050",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 22050,
+            "end_word": 22550,
+            "word_count": 500,
+            "content": "compete effectively in our prioritized areas, it also creates the risk that significant market opportunities or the largest addressable markets may emerge in areas outside our current strategic focus. Many of our competitors offer diverse product portfolios across multiple business lines or pursue broader development across AI modalities, enabling them to offset weaknesses in a particular area. In contrast, any decline in demand for our core offerings, whether due to competition, technological changes, pricing pressure, changes in customer demand, or other factors, would have a direct and disproportionate impact on our revenue and ability to achieve and sustain profitability. Our concentration also reflects a strategy that prioritizes model capability as a principal source of differentiation and relies substantially on organic adoption rather than a large direct sales organization. The risks of that strategy, including the risks that differentiation among advanced models narrows, that customers select providers based on factors other than capability, or that competitors capture the individual users from whom our enterprise adoption often originates, are described in the sections titled “—We face intense competition, and if we are unable to compete effectively, our business, financial condition, and results of operations could be adversely affected” and “—We have a limited history under our current go-to- market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.” The AI industry is rapidly evolving, and it is difficult to predict which modalities or applications will capture the most durable commercial value or how the competitive landscape will shift. If the market for AI models, platforms, and applications develops in ways that do not align with our chosen areas of focus, or if competitors are better positioned to address the areas where the market opportunity ultimately proves largest, our ability to sustain revenue growth and compete effectively could be adversely affected. If we experience a decline in demand for our core offerings, we may not be able to successfully expand our product and application portfolio, and even if we do, our new products and applications may not achieve market acceptance or generate sufficient revenue to offset any decline in our existing business. Further, technical issues, security incidents, regulatory restrictions, or reputational harm affecting our models, platform, and applications could have an immediate and disproportionate impact on our business due to our product concentration where alternative revenue streams may not be available to offset such impact. The market for AI models, platforms, and applications is evolving quickly, and customer requirements and expectations are changing rapidly. Customers may increasingly demand specialized solutions or specialized integration and tooling that we do not currently offer and may not plan to offer, or may seek AI solutions 60 Table of Contents embedded more deeply into enterprise workflows. Enterprises may prefer to develop their own AI capabilities internally or choose competitors that offer more comprehensive product suites. Moreover, because substantially all of our models and applications are built on top of our frontier models, any defect, vulnerability, safety issue,",
+            "themes": [
+                "competition"
+            ]
+        },
+        "risk_factors_032": {
+            "chunk_id": "risk_factors_032",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 13950,
+            "end_word": 14450,
+            "word_count": 500,
+            "content": "capability. We believe the advancing intelligence and capabilities of our models are the principal drivers of their adoption, and we have historically prioritized research and model development rather than new products and applications or sales and marketing. This approach assumes that model capability will continue to be a meaningful source of competitive differentiation. However, as the AI industry matures, the degree of differentiation among advanced 49 Table of Contents AI models may narrow. This convergence may result from factors such as overlapping or similarly sourced training data, the widespread adoption of comparable model architectures, training techniques, and optimization methods, shared access to computing infrastructure, and the rapid dissemination of research advances across the industry. To the extent competitors are able to achieve comparable model capabilities with lower development or deployment costs, our ability to differentiate our models, platform, and applications on the basis of performance, functionality, or cost may be diminished. If differentiation among advanced models narrows, or if customers increasingly select AI providers on the basis of application features, user experience, distribution, integration into products they already use, or the strength of a sales organization rather than model capability, competitors that have invested more heavily than we have in those areas could be better positioned than we are. Responding to such a shift could require us to increase our investment in product development and sales and marketing substantially beyond our current plans, which could take longer or cost more than we anticipate and could reduce the compute and other resources available for frontier research, and we may not be able to execute such a shift quickly or effectively. See also the section titled “—We have a limited history under our current go-to-market strategy, and our efforts to scale and evolve our customer acquisition, engagement, and retention model may not be successful.” If we are unable to compete successfully, our business, financial condition, and results of operations could be adversely affected. If we fail to attract new customers, retain existing customers, or expand usage of our models, platform, and applications, our business, financial condition, and results of operations could be adversely affected. Our future growth depends on our ability to attract new customers, retain existing customers, and expand sales within our existing customer base. We face significant challenges in each of these areas, and failure to execute on our customer acquisition and retention strategies could adversely affect our business, financial condition, and results of operations. We must continue to attract new customers in a cost-effective manner. Potential customers may not understand the benefits of our models, platform, and applications or may be unable to justify the investment in our models, platform, and applications, particularly as existing competitors continue to enhance their offerings, improve performance, expand functionality, or reduce costs. Our ability to demonstrate differentiated value to potential customers may become more difficult as this competition intensifies, or as large technology companies bundle AI capabilities into existing products. If we continue to focus on enterprise customers, we may face longer sales",
+            "themes": [
+                "competition"
+            ]
+        },
+        "risk_factors_031": {
+            "chunk_id": "risk_factors_031",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 13500,
+            "end_word": 14000,
+            "word_count": 500,
+            "content": "could reduce the usability or attractiveness of our offerings, slow adoption, and adversely affect customer demand and revenue. More broadly, as AI models are increasingly used to develop other AI models, the knowledge and techniques required to build frontier models may become more widely available over time, including through distillation, unauthorized access to or theft of model weights, or the diffusion of AI-assisted research and development capabilities across the industry. If the ability to develop highly capable models becomes more broadly available, our technological differentiation could erode and competition could increasingly depend on access to large-scale compute rather than on model development capability. In such an environment, access to sufficient compute on economical terms could become the primary constraint on our ability to train and serve competitive models, and our business, competitive position, and results of operations could be adversely affected if we are unable to secure compute at the scale or cost or on the timeline we require. Additionally, open-weight or open-source AI models may capture a portion of the market for certain use cases, which could exert pricing pressure on our offerings or lead certain customers to adopt open-source alternatives for those use cases. A significant portion of our customer base consists of startups and technology-oriented enterprises that may be more sensitive to adverse macroeconomic conditions and may reduce or delay spending during a downturn. Because our cost structure limits our ability to rapidly adjust spending, a sustained economic downturn could disproportionately disadvantage us relative to larger, better-capitalized competitors. Such competitors may be better positioned to absorb or withstand adverse economic conditions or reductions in customer technology spending due to their greater financial resources, diversified product offerings and customer bases, and more stable revenue streams. It could also disadvantage us relative to smaller startups with leaner cost structures, lower fixed overhead, and fewer long-term contractual commitments that could help enable them to adjust spending more rapidly than we can. As a result, competitive pressures on our business could intensify, which could adversely affect our business, financial condition, and results of operations. If we are unable to differentiate our models, platform, and applications from competing offerings through enhanced functionality, superior performance, better safety features and reliability, lower cost, or other factors, demand for our models, platform, and applications may decline. The rapid pace of technological change in AI means that models, platforms, and applications can quickly become outdated. We must continuously invest in research and development to maintain our competitive position, but there is no guarantee that our investments will result in models, platforms, and applications that customers prefer over competing alternatives. Moreover, we are first and foremost a research lab, and our strategy prioritizes frontier research and model capability. We believe the advancing intelligence and capabilities of our models are the principal drivers of their adoption, and we have historically prioritized research and model development rather than new products and applications or sales and marketing. This approach assumes that model capability will continue to be a meaningful source",
+            "themes": [
+                "competition"
+            ]
+        },
+        "risk_factors_030": {
+            "chunk_id": "risk_factors_030",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 13050,
+            "end_word": 13550,
+            "word_count": 500,
+            "content": "integrated AI capabilities in existing products, and control of cloud infrastructure and distribution channels. Some of these companies also have substantially greater financial, technical, and marketing resources than we do, their own or greater access to sources of compute, longer operating histories, greater brand recognition, and established relationships with current and potential customers and partners. In addition, some have substantially broader and more diverse product and service offerings and may be able to leverage existing relationships with distribution partners and customers to gain business in ways that discourage customers from purchasing our models, platform, and applications. For example, competitors may bundle AI capabilities with other products, integrate AI functionality into products that customers already use, offer closed technology platforms that lock customers into their ecosystems, sell products at zero or negative margins to gain market share, or use their substantial financial resources to subsidize the cost of AI models, platforms, and applications. Customers may prefer to purchase from existing vendors with which they have established relationships, even if our models, platform, and applications offer 48 Table of Contents superior features or performance. Further, large companies that are currently our customers may choose to develop their own AI capabilities internally rather than purchase our models, platform, and applications. Specialized AI labs, on the other hand, are competitive due to their ability to offer specific AI applications and differentiated business models. These companies can move quickly, attract top talent, develop novel approaches, platforms, or business models that disrupt existing competitive dynamics, and introduce technologies or products with greater performance or functionality, lower cost, ease of implementation, or other advantages. Some competitors or customers may have access to proprietary datasets, distribution channels, or domain-specific expertise that we do not possess, or new competitors may emerge that address particular industries or use cases more effectively than our models, platform, and applications, which could enable them to develop more specialized or higher-performing AI systems. In addition, competitors, customers, or other third parties have attempted in the past and will likely continue to attempt to replicate, distill, extract, or otherwise derive the functionality or capabilities of our models through permitted or impermissible means, including through our research previews. These actions could reduce the technological differentiation of our offerings; enable the development of competing products at lower cost, with reduced research and development investment, or that replicate our models without safety controls or safeguards that were incorporated in our versions; implicate national security concerns or strain geopolitical tensions; and intensify competitive pressures. In addition, efforts to prevent or mitigate model replication, distillation, or other forms of extraction may require us to modify our models, platform, and applications, limit features or use cases, or implement technical safeguards that could reduce the usability or attractiveness of our offerings, slow adoption, and adversely affect customer demand and revenue. More broadly, as AI models are increasingly used to develop other AI models, the knowledge and techniques required to build frontier models may become more widely available over time, including through distillation,",
+            "themes": [
+                "competition"
+            ]
+        },
+        "risk_factors_080": {
+            "chunk_id": "risk_factors_080",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 35550,
+            "end_word": 36050,
+            "word_count": 500,
+            "content": "favorable than those applicable to their own competing offerings or to the offerings of other companies, including with respect to pricing, commercial terms, product placement, integration, or access to compute or sales incentives, our competitive position, customer adoption, and business results could be adversely affected. Our relationships with our strategic partners—whether with Amazon, Google, or Microsoft, which simultaneously serve as our investors, customers, distribution partners, and competitors, or with Broadcom, which simultaneously serves as a supplier and lessor—create potential conflicts of interest that are difficult to fully anticipate or mitigate. These CSPs may prioritize their own compute needs or those of their other customers, including competitors in which they have invested, may gain insight into our operations and compute requirements through their roles as providers that could inform their competitive strategies, or may make business decisions regarding their platforms that disadvantage our models, platform, and applications relative to their own offerings or the offerings of other companies they support. Similarly, Broadcom may prioritize the supply of accelerators and infrastructure capacity to other customers, alter the terms of our equipment lease or the operation of our dedicated facilities, or make decisions regarding the availability or pricing of hardware that adversely affect our access to the compute infrastructure it provides. Any deterioration in these relationships, or any decision by Amazon, Google, Microsoft, or Broadcom to reduce their support for our models, platform, and applications or limit our access to compute, could adversely affect our business. In addition, such relationships, including any exclusive or preferential arrangements, investment ties, bundling of services, or cooperative initiatives, have attracted and may in the future attract antitrust or competition law scrutiny from regulators and private plaintiffs in the United States or non-U.S. jurisdictions, and any resulting investigations, enforcement actions, or required modifications to our business arrangements could be costly, distracting, and harmful to our business. If we are unable to manage the foregoing risks, our business, financial condition, and results of operations could be adversely affected. We are pursuing initiatives to develop our own data center infrastructure, which involves significant capital commitments, operational complexities, and execution risks that could adversely affect our business, financial condition, and results of operations. To help reduce our dependence on CSPs, address constraints on available compute, and secure access to compute at the scale necessary for frontier model development, we are pursuing initiatives to develop our own dedicated on-premise data center infrastructure. These efforts include long-term leases and partnerships with third-party partners to procure the underlying real estate, power, and data center facilities while we lease capacity in those facilities and contract with specialized third-party operators for ongoing facility management. We also procure certain compute and infrastructure equipment directly and operate it in dedicated data center facilities leased and operated on our behalf, to our specification. For example, under the 2026 Lease Arrangement, the rent payments over the five-year equipment lease are equal to an aggregate of approximately $125.2 billion excluding interest, with rent payable in quarterly installments and payment obligations typically",
+            "themes": [
+                "competition"
+            ]
+        },
+        "management_discussion_049": {
+            "chunk_id": "management_discussion_049",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 21600,
+            "end_word": 22100,
+            "word_count": 500,
+            "content": "for products and services, employee compensation, operating leases, and interest. The increase in operating cash flow was primarily driven by an improvement in net loss adjusted for non-cash items, partially offset by a lower benefit from changes in working capital, primarily reflecting the timing of payments to vendors and cash receipts from customers. Working capital at any point in time is subject to many variables, including the timing of billings and cash collections, vendor payment terms, and the timing of invoice receipt and payment. Investing Activities Net cash used in investing activities for the year ended December 31, 2025 increased by $3.1 billion compared to the year ended December 31, 2024. The increase was primarily driven by increased purchases of new short- term investments, including U.S. Treasury and agency securities, and corporate debt securities, as well as higher capital expenditures related to servers, networking, and infrastructure equipment, and purchases of intangible assets. These increases were partially offset by proceeds from sales and maturities of short-term investments. Net cash used in investing activities for the year ended December 31, 2024 increased by $20 million compared to the year ended December 31, 2023. The increase was primarily driven by increased capital investments in leasehold improvements and purchases of intangible assets. Net cash used in investing activities was $36.5 billion for the nine months ended September 30, 2026 as compared to cash used in investing activities of $2.0 billion for the nine months ended September 30, 2025 , which primarily reflects the increased purchases of short-term investments, including commercial paper, U.S. Treasury and agency securities and corporate debt securities, in addition to prepayments for leased assets and equipment, and higher capital expenditures related to servers, networking, and infrastructure equipment. This was partially offset by proceeds from sales and maturities of short-term investments. 177 Table of Contents Financing Activities Net cash provided by financing activities for the year ended December 31, 2025 increased by $12.7 billion compared to the year ended December 31, 2024. The increase was primarily driven by increased proceeds from the issuance of redeemable convertible preferred stock, net of issuance costs. Net cash provided by financing activities for the year ended December 31, 2024 increased by $4.9 billion compared to the year ended December 31, 2023. The increase was primarily driven by increased proceeds from the issuance of convertible notes for cash and increased proceeds from the issuance of redeemable convertible preferred stock, net of issuance costs. Net cash provided by financing activities was $110.7 billion for the nine months ended September 30, 2026 as compared to cash provided by financing activities of $18.5 billion for the nine months ended September 30, 2025 . Cash inflows from financing activities resulted from proceeds from the issuance of redeemable convertible preferred stock, net of issuance costs. Off-Balance Sheet Arrangements Other than hosting services and lease commitments incurred in the normal course of business, funding commitments related to our equity method investments, and guaranty and cost reimbursement arrangements with developers to support data center",
+            "themes": [
+                "liquidity"
+            ]
+        },
+        "risk_factors_055": {
+            "chunk_id": "risk_factors_055",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 24300,
+            "end_word": 24800,
+            "word_count": 500,
+            "content": "We may be required to use a substantial portion of our cash flows from operations to pay interest, principal, or other required payments on our indebtedness. The delivery of shares of our Class N common stock upon conversion of our outstanding convertible promissory notes could result in dilution to our existing stockholders. Following this offering and the concurrent private placement, our outstanding convertible promissory notes will represent in the aggregate approximately 25.6% of our Class N common stock and 12.5% of our total outstanding common stock (assuming full conversion without giving effect to the holder’s ownership cap). Pursuant to the terms of the Amazon Notes, to the extent that the full amount of such notes cannot convert into shares of our Class N common stock in connection with this offering as a result of the ownership cap applicable to the Amazon Notes, which Amazon has elected not to waive in connection with this offering, the remaining balance of such notes will automatically convert, subject to Amazon’s ownership cap, into shares of our Class N common stock at the applicable conversion price at the end of each fiscal quarter following this offering or, if such remaining balance of such notes does not convert before the applicable maturity date because of the applicable ownership cap, such balance will be repaid in cash at such maturity date. For more information about our convertible promissory notes, see the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes.” Our ability to make scheduled payments in respect of, to pay interest on, or to refinance our indebtedness, including the A&R Credit Agreement and our outstanding convertible promissory notes, depends on our future performance, which is subject to economic, financial, competitive, and other factors beyond our control. Such payments will reduce the funds available to us for working capital, capital expenditures, and other corporate purposes and may limit our ability to obtain additional financing for working capital, capital expenditures, expansion plans, and other investments. Our business may not be able to generate cash flows from operations in the future that are sufficient to service our debt and make necessary capital expenditures. If we are unable to generate such cash flows, we may be required to adopt one or more alternatives, such as selling assets or obtaining additional debt financing or equity capital on terms that may be onerous or highly dilutive. Our ability to refinance our indebtedness will depend on the capital markets and our financial condition at such time. We may not be able to engage in any of these activities or engage in these activities on desirable terms, which could result in a default on our debt obligations and adversely affect our financial condition. Further, the terms of the A&R Credit Agreement and the Infrastructure Partner 2026 NPA include a number of covenants that limit our ability and our subsidiaries’ ability to, among other things, incur additional indebtedness, create liens, make asset sales or investments, engage in",
+            "themes": [
+                "liquidity"
+            ]
+        },
+        "risk_factors_028": {
+            "chunk_id": "risk_factors_028",
+            "section": "risk_factors",
+            "heading": "Risk Factors",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 12150,
+            "end_word": 12650,
+            "word_count": 500,
+            "content": "satisfaction of specified conditions. In particular, our ability to access additional amounts under certain of these facilities depends on our achievement of certain revenue performance targets and/or the ability of third parties to deliver additional compute to us. While we have historically surpassed all such revenue performance targets, there can be no assurance that revenue will continue to exceed these thresholds at all times in the future. If these conditions are not satisfied, we may be unable to draw additional amounts under the applicable NPA, which could adversely affect our cash flows and liquidity. For more information about the terms of our convertible promissory notes, see the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Liquidity and Capital Resources—Convertible Notes.” We may not be able to obtain additional financing on terms favorable to us, if at all. We evaluate financing opportunities from time to time, and our ability to obtain financing will depend, among other things, on our development efforts, business plans, and operating performance and the condition of the capital markets at the time we seek financing. The equity and debt markets may experience extreme volatility and disruption from time to time, which could result in higher credit spreads in such markets and higher funding costs for us. If we are unable to generate sufficient revenue growth or obtain adequate financing or financing on terms satisfactory to us when we require it, our ability to continue to support our business growth, scale our infrastructure, develop new models, platform, and applications, enhance our existing models, platform, and applications, and respond to business challenges may be impaired, and our business, financial condition, and results of operations may be adversely affected. Our company culture has contributed to our success and, if we cannot maintain this culture as we grow, our business could be adversely affected. We believe that our company culture is a critical component of our success. We are a mission-driven company and our culture reflects a strong emphasis on the Company Purpose. Our ability to continue to cultivate and maintain this culture is essential to our growth and continued success. We face a number of challenges associated with our commitment to our company culture, including: • the need to identify, attract, reward, and retain people in leadership positions in our organization who share and further our culture, values, and mission; • the increasing size and geographic diversity of our workforce, and our ability to promote a uniform and consistent culture across all of our offices and employees; 47 Table of Contents • internal and external perceptions about our mission, values, commitment to safety, and uses of our models, platform, and applications; • engagement with government policymakers on issues that resonate differently across our workforce; • competitive pressures to move in directions that may divert us from our mission and values; • the rigorous, values-driven standards we apply in hiring and decision-making, which may slow the pace at which we can scale our workforce or expand our",
+            "themes": [
+                "liquidity"
+            ]
+        },
+        "management_discussion_038": {
+            "chunk_id": "management_discussion_038",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 16650,
+            "end_word": 17150,
+            "word_count": 500,
+            "content": "increase significantly as we expand our build-out, and we expect these investments to result in significant net cash used in operating and investing activities for the foreseeable future. Our net cash used in these activities may increase regardless of whether our financial performance improves. The magnitude and timing of these investments are inherently uncertain and may change materially over short periods, including as a result of decisions to accelerate or expand our build-out, and such changes could rapidly and significantly affect our cash flows for a given period. In addition, these investments are subject to known trends and uncertainties that could adversely affect our results of operations. The compute and chips necessary for frontier model development are available from a limited number of suppliers and geographies and are subject to intense competition, supply constraints, and evolving export controls, and we have historically operated in a compute-constrained environment in which demand for compute has exceeded the supply available to us. In addition, certain of the CSPs and chip partners on which we rely provide us capital or credit support, serve as our infrastructure vendors, and develop and offer AI models and services that compete with ours. These relationships could give rise to conflicts of interest that affect our access to compute, its cost, the prioritization of our workloads, or the terms on which such capital or credit support is provided. For a discussion of these and other risks, see the section titled “Risk Factors.” We also intend to use a portion of the net proceeds we receive from this offering and the concurrent private placement to satisfy our anticipated tax withholding and remittance obligations of $4.3 billion related to the RSU Settlement. This amount is based upon the initial public offering price of $83.00 per share and an assumed 50.90% tax withholding rate. We believe our existing available cash and cash equivalents and short-term investments, together with cash generated from sales and amounts available under our A&R Credit Facility, will be sufficient to support working capital, operating and finance lease payments, and capital expenditure requirements for at least the next 12 months from the date of this prospectus. However, our future capital requirements will depend on many factors, including our revenue growth, the timing and extent of our investments in compute and infrastructure capacity, including additional or expanded CSP, equipment lease, and data center arrangements, the success and expansion of our sales, marketing, and business development strategies, any potential future investment in complementary businesses, products, technologies, assets, and talent, risks associated with the AI industry, and other factors described under “—Key Factors Affecting Our Performance.” As a result of these and other factors, we may be required to seek additional financing sooner than we currently anticipate. If we determine that additional financing is required, we may not be able to raise it on terms acceptable to us or at all. Any such financing, if completed, may be costly, dilutive, or lead to restrictions on how we operate our business. If we",
+            "themes": [
+                "liquidity"
+            ]
+        },
+        "management_discussion_055": {
+            "chunk_id": "management_discussion_055",
+            "section": "management_discussion",
+            "heading": "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 24300,
+            "end_word": 24800,
+            "word_count": 500,
+            "content": "the benefit of Broadcom and may be required to deposit additional cash under certain circumstances for the benefit of Broadcom. Our two special purpose subsidiaries entered into agreements for the Lease Arrangements, the obligations of which are guaranteed by Anthropic, PBC, and such obligations are secured by the leased equipment. Further, we agreed to customary events of default, including cross-defaults, upon which our obligations may be accelerated. We may, if needed, finance a certain amount of our quarterly rent payments under the 2026 Lease Arrangement through the issuance of convertible promissory notes under the Infrastructure Partner 2026 NPA in certain circumstances. See the section titled “—Convertible Notes— Broadcom” for more information. In the second quarter of 2026, Broadcom assigned a portion of its rights under one of the master equipment leases to another third party. In October 2026, Broadcom assigned to a newly formed special purpose financing entity its rights and obligations with respect to a portion of the equipment under the 2026 Lease Arrangement. These assignments did not increase our aggregate rent payments under the Lease Arrangements. Quantitative and Qualitative Disclosures about Market Risk We are exposed to market risks in the ordinary course of our business. Market risk represents the risk of loss that may impact our financial position due to adverse changes in financial market prices and rates. Our market risk exposure is primarily the result of fluctuations in interest rates and foreign currency exchange rates. Interest Rate Risk As of September 30, 2026 , we had $95.6 billion of cash and cash equivalents and $36.3 billion of short-term investments in a variety of securities, including money market funds, U.S. Treasury and agency securities, corporate debt securities, and commercial paper. In addition, we had $2.6 billion of restricted cash primarily due to amounts held as collateral for our lease and other obligations. Our cash, cash equivalents, and short- term investments are held for working capital purposes, and we do not enter into investments for trading or speculative purposes. A hypothetical 100 basis point increase or decrease in interest rates would have resulted in a decrease or increase, respectively, of $310 million in the market value of our cash equivalents and short- term investments as of September 30, 2026 . Foreign Currency Exchange Risk We transact business globally in multiple currencies, with the vast majority of our revenue denominated in U.S. dollars and, to a lesser extent, other currencies such as euros and British pounds. Our international revenue, as well as costs and expenses denominated in foreign currencies, and intercompany transactions with our foreign subsidiaries, expose us to the risk of fluctuations in foreign currency exchange rates against the U.S. dollar. A hypothetical 10% change in foreign currency exchange rates applicable to our business would not have had a material impact on our consolidated financial statements as of September 30, 2026 . We have not entered into 181 Table of Contents derivative or hedging transactions, but we may enter into such arrangements in the future if our exposure",
+            "themes": [
+                "liquidity"
+            ]
+        },
+        "dilution_002": {
+            "chunk_id": "dilution_002",
+            "section": "dilution",
+            "heading": "Dilution",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 450,
+            "end_word": 950,
+            "word_count": 500,
+            "content": "stockholders and an immediate dilution in pro forma as adjusted net tangible book value of $73.30 per share to investors purchasing shares of our Class A common stock in this offering at the initial public offering price. The following table illustrates this dilution on a per share basis: Initial public offering price per share $ 83.00 Historical net tangible book value per share as of September 30, 2026 $ (68.47) Increase per share attributable to the pro forma adjustments described above 70.43 Pro forma net tangible book value per share as of September 30, 2026 1.96 Increase in pro forma net tangible book value per share attributable to new investors purchasing shares of Class A common stock in this offering and Class N common stock in the concurrent private placement 7.74 Pro forma as adjusted net tangible book value per share immediately after this offering and the concurrent private placement 9.70 Dilution in pro forma as adjusted net tangible book value per share to new investors in this offering and the concurrent private placement $ 73.30 If the underwriters’ option to purchase additional shares of our Class A common stock from us is exercised in full, the pro forma as adjusted net tangible book value per share of our Class A common stock would be $10.50 per share, and the dilution in pro forma net tangible book value per share to new investors purchasing shares of Class A common stock in this offering and Class N common stock in the concurrent private placement would be $72.50 per share. The following table presents, as of September 30, 2026, after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement, the differences between the 135 Table of Contents existing stockholders and the new investors purchasing shares of our Class A common stock in this offering and Class N common stock in the concurrent private placement with respect to the number of shares purchased from us, the total consideration paid or to be paid to us, which includes net proceeds received from the issuance of our capital stock, and the average price per share paid or to be paid to us at the initial public offering price of $83.00 per share, before deducting underwriting discounts and commissions and estimated offering expenses payable by us: Shares Purchased Total Consideration Weighted- Average Price Per Share Number Percent Amount Percent Existing stockholders 11,950,037,913 90.4 % $ 137,288,814,817 56.6 % $ 11.49 New investors 956,351,354 7.2 % 79,377,162,382 32.7 % $ 83.00 Concurrent private placement investors 313,253,007 2.4 % 25,999,999,581 10.7 % $ 83.00 Total 13,219,642,274 100.0 % $ 242,665,976,780 100.0 % $ 18.36 ______________ Note: Totals of percentages may not foot due to rounding. The foregoing table does not reflect any sales by the selling stockholders in this offering. Sales by the selling stockholders in this offering will cause the number of shares held by existing stockholders to be reduced to 11,926,389,267 shares, or approximately 90.2% of the total",
+            "themes": [
+                "valuation_and_dilution"
+            ]
+        },
+        "capitalization_001": {
+            "chunk_id": "capitalization_001",
+            "section": "capitalization",
+            "heading": "Capitalization",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 0,
+            "end_word": 500,
+            "word_count": 500,
+            "content": "The following table sets forth our cash, cash equivalents, and short-term investments, as well as our capitalization, as of September 30, 2026: • on an actual basis; • on a pro forma basis, giving effect to (i) the Preferred Stock Conversion, as if such conversion had occurred on September 30, 2026, (ii) the Convertible Notes Conversion, as if such conversion had occurred on September 30, 2026, (iii) the Class F Stock Issuance, as if it had occurred on September 30, 2026, (iv) an increase to additional paid-in capital and accumulated deficit related to stock-based compensation of $14.7 billion related to RSUs subject to the RSU Settlement, reflecting modifications of such RSUs subsequent to September 30, 2026 at modification-date fair values based on the initial public offering price of $83.00 per share, and (v) the filing and effectiveness of our amended and restated certificate of incorporation in Delaware that will become effective immediately prior to the completion of this offering; and • on a pro forma as adjusted basis, giving effect to (i) the pro forma adjustments set forth above, (ii) the sale and issuance by us of 956,351,354 shares of our Class A common stock in this offering, based upon the initial public offering price of $83.00 per share and after deducting underwriting discounts and commissions and estimated offering expenses payable by us, (iii) the sale and issuance by us of 313,253,007 shares of our Class N common stock in the concurrent private placement, based upon the initial public offering price of $83.00 per share, and (iv) the use of net proceeds from this offering and the concurrent private placement, together with existing cash and cash equivalents, if necessary, to satisfy the estimated tax withholding and remittance obligations related to the RSU Settlement. We will not receive any proceeds from the sale of shares of our Class A common stock by any of the selling stockholders. You should read the pro forma as adjusted information set forth in the table below together with our consolidated financial statements and related notes and the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations” that are included elsewhere in this prospectus. 131 Table of Contents As of September 30, 2026 Actual Pro Forma Pro Forma As Adjusted (in millions, except share and per share amounts) Cash, cash equivalents, and short-term investments $ 131,845 $ 131,845 $ 232,351 Convertible notes payable $ 130,502 $ 109,742 $ 109,742 Redeemable convertible preferred stock, par value $0.00001 per share: 1,040,440,652 shares authorized, 853,394,043 issued and outstanding, actual; no shares authorized, issued, and outstanding, pro forma and pro forma as adjusted 157,510 — — Stockholders’ equity (deficit): Preferred stock, par value $0.00001 per share: no shares authorized, issued, and outstanding, actual; 30,000,000,000 shares authorized, no shares issued and outstanding, pro forma and pro forma as adjusted — — — Class A common stock, par value $0.00001 per share: 10,906,111,730 shares authorized, 2,168,788,227 shares issued and outstanding, actual; 300,000,000,000 shares authorized, 6,626,752,642 shares issued and",
+            "themes": [
+                "valuation_and_dilution"
+            ]
+        },
+        "dilution_001": {
+            "chunk_id": "dilution_001",
+            "section": "dilution",
+            "heading": "Dilution",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 0,
+            "end_word": 500,
+            "word_count": 500,
+            "content": "If you invest in our Class A common stock in this offering, your ownership interest will be diluted to the extent of the difference between the initial public offering price per share of our Class A common stock and the pro forma as adjusted net tangible book value per share of our Class A common stock and Class N common stock immediately after this offering and the concurrent private placement. Net tangible book value dilution per share to new investors represents the difference between the amount per share paid by purchasers of shares of our Class A common stock in this offering and the pro forma as adjusted net tangible book value per share of our Class A common stock and Class N common stock immediately after completion of this offering and the concurrent private placement. Net tangible book value per share is determined by dividing our total tangible assets less our total liabilities and redeemable convertible preferred stock by the number of shares of our Class A common stock and Class N common stock outstanding; because our Class T common stock, Class F common stock, and Class E common stock have no economic rights, they are excluded from the per share calculation. Our historical net tangible book value as of September 30, 2026 was $(150.6) billion , or $(68.47) per share. Our pro forma net tangible book value as of September 30, 2026 was $23.4 billion , or $1.96 per share, based on the total number of shares of our Class A common stock and Class N common stock outstanding as of September 30, 2026, after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Initial Public Benefit Issuance, and RSU Settlement. After giving effect to (i) the pro forma adjustments set forth above, (ii) the sale by us of 956,351,354 shares of our Class A common stock in this offering at the initial public offering price of $83.00 per share, after deducting underwriting discounts and commissions and estimated offering expenses payable by us , (iii) the sale by us of 313,253,007 shares of our Class N common stock in the concurrent private placement at the initial public offering price of $83.00 per share, and (iv) the use of net proceeds from this offering and the concurrent private placement , together with existing cash and cash equivalents, if necessary, to satisfy the estimated tax withholding and remittance obligations related to the RSU Settlement, our pro forma as adjusted net tangible book value as of September 30, 202 6 would have been $128.2 billion, or $9.70 per share. This represents an immediate increase in pro forma as adjusted net tangible book value of $7.74 per share to our existing stockholders and an immediate dilution in pro forma as adjusted net tangible book value of $73.30 per share to investors purchasing shares of our Class A common stock in this offering at the initial public offering price. The following table illustrates this dilution on a per share basis: Initial public",
+            "themes": [
+                "valuation_and_dilution"
+            ]
+        },
+        "capitalization_002": {
+            "chunk_id": "capitalization_002",
+            "section": "capitalization",
+            "heading": "Capitalization",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 450,
+            "end_word": 950,
+            "word_count": 500,
+            "content": "no shares authorized, issued, and outstanding, actual; 30,000,000,000 shares authorized, no shares issued and outstanding, pro forma and pro forma as adjusted — — — Class A common stock, par value $0.00001 per share: 10,906,111,730 shares authorized, 2,168,788,227 shares issued and outstanding, actual; 300,000,000,000 shares authorized, 6,626,752,642 shares issued and outstanding, pro forma; and 300,000,000,000 shares authorized, 7,583,103,996 shares issued and outstanding, pro forma as adjusted — — — Class N common stock, par value $0.00001 per share: 7,128,888,270 shares authorized, 30,643,060 shares issued and outstanding, actual; 100,000,000,000 shares authorized, 5,323,285,271 shares issued, and 4,476,444,311 shares outstanding, pro forma; and 100,000,000,000 shares authorized, 5,636,538,278 shares issued, and 4,789,697,318 shares outstanding, pro forma as adjusted (1) — — — Class T common stock, par value $0.00001 per share: 1 share authorized, 1 share issued and outstanding, actual, pro forma, and pro forma as adjusted — — — Class F common stock, par value $0.00001 per share: no shares authorized, issued, and outstanding, actual; 1 share authorized, 1 share issued and outstanding, pro forma and pro forma as adjusted — — — Class E common stock, par value $0.00001 per share: no shares authorized, issued, and outstanding, actual; 30,000,000,000 shares authorized, no shares issued and outstanding, pro forma and pro forma as adjusted — — — Additional paid-in capital 6,481 198,759 303,530 Accumulated other comprehensive income (loss) (161) (161) (161) Accumulated deficit (156,193) (174,482) (174,482) Total stockholders’ equity (deficit) (149,873) 24,116 128,887 Total capitalization $ 138,139 $ 133,858 $ 238,629 ______________ (1) The number of shares of Class N common stock issued on a pro forma and pro forma as adjusted basis includes shares issued in the Initial Public Benefit Issuance, which (i) are considered legally outstanding, (ii) are not considered outstanding for accounting purposes while held by our wholly owned subsidiary, and (iii) accordingly are not reflected as outstanding in the table above. If the underwriters’ option to purchase additional shares of our Class A common stock from us were exercised in full, pro forma as adjusted cash, cash equivalents, and short-term investments; additional paid-in capital; total stockholders’ equity (deficit); total capitalization; and shares of Class A common stock outstanding as of September 30, 2026 would be $244.6 billion, $315.7 billion, $141.1 billion, $250.8 billion, and 7,730,103,996 shares of Class A common stock, respectively. 132 Table of Contents The pro forma and pro forma as adjusted columns in the table above are based on 6,626,752,642 shares of our Class A common stock, 5,323,285,271 shares of our Class N common stock, one share of our Class T common stock, and one share of our Class F common stock outstanding as of September 30, 2026 (after giving effect to the Preferred Stock Conversion, Convertible Notes Conversion, Class F Stock Issuance, Initial Public Benefit Issuance, and RSU Settlement), and exclude the following: • 1,774,342,693 shares of our Class A common stock issuable upon the exercise of options to purchase shares of our Class A common stock outstanding as of September 30, 2026, with a",
+            "themes": [
+                "valuation_and_dilution"
+            ]
+        },
+        "offering_002": {
+            "chunk_id": "offering_002",
+            "section": "offering",
+            "heading": "The Offering",
+            "source_file": "Anthropic, PBC - 424(b)(4).html",
+            "start_word": 450,
+            "end_word": 950,
+            "word_count": 500,
+            "content": "stock in full) Class N common stock to be outstanding after this offering and the concurrent private placement 5,636,538,278 shares 20 Table of Contents Class T common stock to be outstanding after this offering and the concurrent private placement 1 share Class E common stock to be outstanding after this offering and the concurrent private placement 0 shares Class F common stock to be outstanding after this offering and the concurrent private placement 1 share Class A, Class N, Class T, Class E, and Class F common stock to be outstanding after this offering and the concurrent private placement 13,219,642,276 shares (or 13,366,642,276 shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full) Use of proceeds We estimate that the net proceeds from the sale of shares of our Class A common stock by us in this offering and the sale of shares of our Class N common stock by us in the concurrent private placement will be approximately $104.8 billion (or approximately $117.0 billion if the underwriters’ option to purchase additional shares of our Class A common stock is exercised in full), based upon the initial public offering price of $83.00 per share, and after deducting underwriting discounts and commissions (which apply only to the shares of Class A common stock sold in this offering and not the shares of our Class N common stock sold in the concurrent private placement) and estimated offering expenses payable by us. We will not receive any proceeds from the sale of shares of Class A common stock by the selling stockholders. The principal purposes of this offering and the concurrent private placement are to increase our capitalization and financial flexibility, create a public market for our Class A common stock, facilitate an orderly distribution of shares for the selling stockholders, and enable access to the public equity markets for us and our stockholders. We intend to use the net proceeds from this offering and the concurrent private placement for general corporate purposes, including working capital, operating expenses, and capital expenditures, including investments in compute and infrastructure, as well as hiring and retention of highly skilled personnel. Additionally, we may use a portion of the net proceeds to acquire or invest in businesses, products, services, or technologies. However, we do not have agreements or commitments for any material acquisitions or investments at this time. We also intend to use a portion of the net proceeds to satisfy our anticipated tax withholding and remittance obligations related to the settlement of certain of our outstanding RSUs. See the section titled “Use of Proceeds” for more information. 21 Table of Contents Proposed purchases by certain existing stockholders Certain members of our board of directors and entities affiliated or associated with them have indicated an interest in purchasing shares of our Class A common stock in this offering at the initial public offering price at an aggregate purchase price of up to $305 million . Because these indications",
+            "themes": [
+                "valuation_and_dilution"
+            ]
+        }
+    }
+}
