@@ -1,4 +1,4 @@
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, NavigableString, Comment
 
 def inspect_document(file_path):
     with open(file_path, 'r', encoding='UTF-8') as f:
@@ -173,7 +173,43 @@ def merge_headings(sections):
 
     return merged
 
+def extract_section(current_section, next_section=None):
+    start_element = current_section["end_element"]
 
+    stop_element = (
+        next_section["start_element"]
+        if next_section is not None
+        else None
+    )
+
+    text_parts = []
+
+    for element in start_element.next_elements:
+
+        if element is stop_element:
+            break
+
+        if not isinstance(element, NavigableString):
+            continue
+
+        if isinstance(element, Comment):
+            continue
+
+        if any(parent is start_element for parent in element.parents):
+            continue
+
+        if any(
+            parent.name in ["script", "style", "noscript"]
+            for parent in element.parents
+        ):
+            continue
+
+        text = str(element).strip()
+
+        if text:
+            text_parts.append(text)
+
+    return " ".join(text_parts)
 
 if __name__ == "__main__":
     file_path = "assets/Anthropic, PBC - 424(b)(4).html"
@@ -205,4 +241,20 @@ if __name__ == "__main__":
                 section["start_element"] is section["end_element"]
             )
 
+    for i, section in enumerate(merged_sections):
+        if section["heading"] == "Risk Factors":
+            next_section = merged_sections[i + 1]
 
+            content = extract_section(section, next_section)
+
+            print("\nSection:", section["heading"])
+            print("Characters:", len(content))
+            print("Words:", len(content.split()))
+
+            print("\nFirst 1500 characters:")
+            print(content[:1500])
+
+            print("\nLast 1000 characters:")
+            print(content[-1000:])
+
+            break
