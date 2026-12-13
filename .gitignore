@@ -1,0 +1,84 @@
+# ==========================================
+# Environment variables and API credentials
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+.streamlit/secrets.toml
+
+# ==========================================
+# Python virtual environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Python cache and compiled files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# IDE and editor configuration
+# ==========================================
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# ==========================================
+# Python packaging and distribution
+# ==========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# ==========================================
+# Testing and code analysis
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+logs/
+
+# ==========================================
+# Jupyter notebooks
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Generated AI debate outputs
+# ==========================================
+debate_results.json
+judge_results.json
+debate_history.json
+validation_results.json
+outputs/
