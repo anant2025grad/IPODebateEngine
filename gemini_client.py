@@ -1,6 +1,7 @@
 import os
 import json
 import time
+import re
 
 from dotenv import load_dotenv
 from google import genai
@@ -10,8 +11,9 @@ from google.genai import errors
 
 load_dotenv()
 
-MAX_RETRIES = 3
+MAX_RETRIES = 5
 RETRY_DELAY = 5
+MIN_REQUEST_INTERVAL = 30
 
 
 class GeminiClient:
@@ -20,6 +22,7 @@ class GeminiClient:
 
         api_key = os.getenv("GEMINI_API_KEY")
         self.model = os.getenv("GEMINI_MODEL")
+        self.last_request_time = None
 
         if not api_key:
             raise ValueError(
@@ -33,12 +36,47 @@ class GeminiClient:
 
         self.client = genai.Client(api_key=api_key)
 
+    def wait_for_rate_limit(self):
+
+        if self.last_request_time is not None:
+
+            elapsed = time.monotonic() - self.last_request_time
+            remaining = MIN_REQUEST_INTERVAL - elapsed
+
+            if remaining > 0:
+                print(f"Rate limit protection: waiting {remaining:.1f}s")
+                time.sleep(remaining)
+
+        self.last_request_time = time.monotonic()
+
+    @staticmethod
+    def get_retry_delay(error, attempt):
+
+        message = str(error)
+
+        match = re.search(
+            r"retry in\s+([\d.]+)\s*s",
+            message,
+            re.IGNORECASE
+        )
+
+        if match:
+            return max(
+                RETRY_DELAY * (2 ** attempt),
+                float(match.group(1)) + 2
+            )
+
+        if getattr(error, "code", None) == 429:
+            return max(60, RETRY_DELAY * (2 ** attempt))
+
+        return RETRY_DELAY * (2 ** attempt)
+
     def generate(
-        self,
-        prompt,
-        system_instruction=None,
-        temperature=0.3,
-        json_output=False
+            self,
+            prompt,
+            system_instruction=None,
+            temperature=0.3,
+            json_output=False
     ):
 
         config = types.GenerateContentConfig(
@@ -54,6 +92,8 @@ class GeminiClient:
         for attempt in range(MAX_RETRIES):
 
             try:
+
+                self.wait_for_rate_limit()
 
                 response = self.client.models.generate_content(
                     model=self.model,
@@ -90,11 +130,11 @@ class GeminiClient:
                 if not retryable or attempt == MAX_RETRIES - 1:
                     raise
 
-                delay = RETRY_DELAY * (2 ** attempt)
+                delay = self.get_retry_delay(error, attempt)
 
                 print(
                     f"Temporary API error: {status_code}. "
-                    f"Retrying in {delay} seconds..."
+                    f"Retrying in {delay:.1f} seconds..."
                 )
 
                 time.sleep(delay)
