@@ -1,0 +1,144 @@
+{
+    "metadata": {
+        "source": "Yahoo Finance via yfinance",
+        "retrieved_at_utc": "2026-12-13T12:48:12.361688+00:00",
+        "currency": "USD",
+        "monetary_unit": "millions",
+        "requested_company_count": 3,
+        "company_count": 3,
+        "complete_company_fetch": true,
+        "limitations": [
+            "Provider fields may be delayed, missing, or use different reporting dates.",
+            "Revenue growth is provider-reported quarterly year-over-year growth, not annual growth.",
+            "Provider free cash flow and operating margin periods are not independently verified.",
+            "FCF margin assumes provider free cash flow is comparable to trailing revenue.",
+            "Comparable companies are reference points, not direct equivalents to the IPO case study.",
+            "Retrieval timestamp is not the market quote or financial statement date."
+        ]
+    },
+    "companies": {
+        "MSFT": {
+            "ticker": "MSFT",
+            "company": "Microsoft",
+            "retrieved_at_utc": "2026-12-13T12:48:11.973395+00:00",
+            "currency": "USD",
+            "monetary_unit": "millions",
+            "source": "Yahoo Finance via yfinance",
+            "enterprise_value_source": "enterpriseValue",
+            "financials": {
+                "market_cap": 3266857.1402,
+                "enterprise_value": 3336279.1629,
+                "revenue_ttm": 346444.9884,
+                "total_debt": 133930.9998,
+                "total_cash": 64509.0017,
+                "ebitda_ttm": 205690.9947,
+                "free_cash_flow_provider": 2994.1251
+            },
+            "metrics": {
+                "ev_to_revenue": 9.63,
+                "price_to_sales": 9.4297,
+                "ev_to_ebitda": 16.2199,
+                "operating_margin_pct_provider": 47.104,
+                "revenue_growth_pct_quarterly_yoy_provider": 18.8,
+                "fcf_margin_pct_provider_based": 0.8642
+            }
+        },
+        "GOOGL": {
+            "ticker": "GOOGL",
+            "company": "Alphabet",
+            "retrieved_at_utc": "2026-12-13T12:48:12.186399+00:00",
+            "currency": "USD",
+            "monetary_unit": "millions",
+            "source": "Yahoo Finance via yfinance",
+            "enterprise_value_source": "enterpriseValue",
+            "financials": {
+                "market_cap": 3305241.8376,
+                "enterprise_value": 3208497.8565,
+                "revenue_ttm": 471097.9994,
+                "total_debt": 150330.9988,
+                "total_cash": 265098.0024,
+                "ebitda_ttm": 185515.9992,
+                "free_cash_flow_provider": -1162.5
+            },
+            "metrics": {
+                "ev_to_revenue": 6.8107,
+                "price_to_sales": 7.016,
+                "ev_to_ebitda": 17.295,
+                "operating_margin_pct_provider": 33.321,
+                "revenue_growth_pct_quarterly_yoy_provider": 24.7,
+                "fcf_margin_pct_provider_based": -0.2468
+            }
+        },
+        "PLTR": {
+            "ticker": "PLTR",
+            "company": "Palantir",
+            "retrieved_at_utc": "2026-12-13T12:48:12.361655+00:00",
+            "currency": "USD",
+            "monetary_unit": "millions",
+            "source": "Yahoo Finance via yfinance",
+            "enterprise_value_source": "enterpriseValue",
+            "financials": {
+                "market_cap": 433299.9475,
+                "enterprise_value": 423080.788,
+                "revenue_ttm": 7288.2601,
+                "total_debt": 225.267,
+                "total_cash": 10561.5309,
+                "ebitda_ttm": 3355.2901,
+                "free_cash_flow_provider": 2652.4877
+            },
+            "metrics": {
+                "ev_to_revenue": 58.0496,
+                "price_to_sales": 59.4518,
+                "ev_to_ebitda": 126.0937,
+                "operating_margin_pct_provider": 45.638,
+                "revenue_growth_pct_quarterly_yoy_provider": 95.9,
+                "fcf_margin_pct_provider_based": 36.394
+            }
+        }
+    },
+    "summary": {
+        "ev_to_revenue": {
+            "sample_size": 3,
+            "min": 6.8107,
+            "max": 58.0496,
+            "mean": 24.8301,
+            "median": 9.63
+        },
+        "price_to_sales": {
+            "sample_size": 3,
+            "min": 7.016,
+            "max": 59.4518,
+            "mean": 25.2992,
+            "median": 9.4297
+        },
+        "ev_to_ebitda": {
+            "sample_size": 3,
+            "min": 16.2199,
+            "max": 126.0937,
+            "mean": 53.2029,
+            "median": 17.295
+        },
+        "operating_margin_pct_provider": {
+            "sample_size": 3,
+            "min": 33.321,
+            "max": 47.104,
+            "mean": 42.021,
+            "median": 45.638
+        },
+        "revenue_growth_pct_quarterly_yoy_provider": {
+            "sample_size": 3,
+            "min": 18.8,
+            "max": 95.9,
+            "mean": 46.4667,
+            "median": 24.7
+        },
+        "fcf_margin_pct_provider_based": {
+            "sample_size": 3,
+            "min": -0.2468,
+            "max": 36.394,
+            "mean": 12.3371,
+            "median": 0.8642
+        }
+    },
+    "errors": {}
+}
