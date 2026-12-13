@@ -1,7 +1,4 @@
-from operator import add
-
 from bs4 import BeautifulSoup
-import re
 
 def inspect_document(file_path):
     with open(file_path, 'r', encoding='UTF-8') as f:
@@ -79,6 +76,19 @@ def inspect_anchor(file_path, section_name):
 
             print("-" * 60)
 
+
+def parse_style(style):
+    properties = {}
+
+    for declaration in style.split(';'):
+        if ':' not in declaration:
+            continue
+
+        key, value = declaration.split(':', 1)
+        properties[key.strip()] = value.strip()
+
+    return properties
+
 def discover_sections(file_path):
     with open(file_path, 'r', encoding='UTF-8') as f:
         soup = BeautifulSoup(f.read(), 'lxml')
@@ -87,8 +97,6 @@ def discover_sections(file_path):
 
     sections = []
     processed_parents = set()
-
-
 
     for font in fonts:
         style = font.get('style', '')
@@ -108,17 +116,72 @@ def discover_sections(file_path):
             processed_parents.add(parent_id)
 
             if text:
-                sections.append(text)
+                sections.append({
+                    'heading': text,
+                    'style': parse_style(parent.get('style', '')),
+                    'container_id': id(parent.parent)
+                })
 
     return sections
+
+def parse_coordinate(value):
+    if value is None:
+        return None
+
+    try:
+        return float(value.replace("pt", ""))
+    except ValueError:
+        return None
+
+def merge_headings(sections):
+    merged = []
+
+    for section in sections:
+        current_top = parse_coordinate(
+            section["style"].get("top")
+        )
+
+        if merged:
+            previous = merged[-1]
+
+            same_container = (
+                section["container_id"] == previous["container_id"]
+            )
+
+            if (
+                same_container
+                and current_top is not None
+                and previous["last_top"] is not None
+            ):
+                distance = current_top - previous["last_top"]
+
+                if 22 <= distance <= 26:
+                    previous["heading"] += " " + section["heading"]
+                    previous["last_top"] = current_top
+                    continue
+
+        merged.append({
+            "heading": section["heading"],
+            "container_id": section["container_id"],
+            "start_top": current_top,
+            "last_top": current_top
+        })
+
+    return merged
+
 
 
 if __name__ == "__main__":
     file_path = "assets/Anthropic, PBC - 424(b)(4).html"
 
     sections = discover_sections(file_path)
+    merged_sections = merge_headings(sections)
 
-    print(f"Total sections: {len(sections)}")
 
-    for i, section in enumerate(sections, start=1):
+    print(f"Original headings: {len(sections)}")
+    print(f"Merged headings: {len(merged_sections)}")
+
+    for i, section in enumerate(merged_sections, start=1):
         print(f"Section {i}. {section}")
+
+
