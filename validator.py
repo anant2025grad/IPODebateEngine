@@ -12,31 +12,101 @@ def normalize(value):
     return ' '.join(str(value).strip().lower().split())
 
 
-def expected_unit(entry, metadata):
-    metric = entry.get('metric', '').lower()
-    kind = entry['type']
-    if kind == 'comparable_summary' and entry.get('statistic') == 'sample_size':
-        return 'count'
-    if kind.startswith('comparable'):
-        if 'pct' in metric:
-            return 'percent'
-        if metric in ('ev_to_revenue', 'price_to_sales', 'ev_to_ebitda'):
-            return 'multiple'
-        if kind == 'comparable_company' and entry.get('category') == 'financials':
-            return 'usd millions'
-    if kind == 'financial_calculation':
-        if entry.get('category') == 'revenue_growth' or metric in ('operating_margin', 'compute_expense_ratio', 'personnel_expense_ratio', 'operating_expense_ratio', 'fcf_margin', 'operating_cash_flow_margin', 'capex_ratio', 'liabilities_to_assets_ratio'):
-            return 'percent'
-        if metric in ('current_ratio', 'convertible_debt_coverage'):
-            return 'multiple'
-    if kind == 'financial_statement':
-        if 'per share' in metric:
-            return 'usd per share'
-        if metric.startswith("weighted-average shares outstanding"):
-            if metadata["financial"].get("share_unit") == "thousands":
-                return "thousands of shares"
 
-            return "unverified"
+def expected_unit(entry, metadata):
+
+    metric = entry.get("metric", "").lower()
+    kind = entry["type"]
+
+    financial_metadata = metadata.get("financial", {})
+
+    monetary_unit = financial_metadata.get("monetary_unit")
+    currency = financial_metadata.get("currency")
+    share_unit = financial_metadata.get("share_unit")
+
+    # Comparable company summary statistics
+    if kind == "comparable_summary":
+        if entry.get("statistic") == "sample_size":
+            return "count"
+
+    # Comparable company metrics
+    if kind.startswith("comparable"):
+
+        if "pct" in metric:
+            return "percent"
+
+        if metric in (
+            "ev_to_revenue",
+            "price_to_sales",
+            "ev_to_ebitda"
+        ):
+            return "multiple"
+
+        if (
+            kind == "comparable_company"
+            and entry.get("category") == "financials"
+        ):
+            return "usd millions"
+
+    # Calculated financial metrics
+    if kind == "financial_calculation":
+
+        percentage_metrics = (
+            "operating_margin",
+            "compute_expense_ratio",
+            "personnel_expense_ratio",
+            "operating_expense_ratio",
+            "fcf_margin",
+            "operating_cash_flow_margin",
+            "capex_ratio",
+            "liabilities_to_assets_ratio"
+        )
+
+        if (
+            entry.get("category") == "revenue_growth"
+            or metric in percentage_metrics
+        ):
+            return "percent"
+
+        if metric in (
+            "current_ratio",
+            "convertible_debt_coverage"
+        ):
+            return "multiple"
+
+    # Financial statement exceptions
+    if kind == "financial_statement":
+
+        if "per share" in metric:
+            return (
+                "usd per share"
+                if currency == "USD"
+                else "unverified"
+            )
+
+        if metric.startswith(
+            "weighted-average shares outstanding"
+        ):
+            return (
+                "thousands of shares"
+                if share_unit == "thousands"
+                else "unverified"
+            )
+
+    # Standard monetary values
+    if kind in (
+        "financial_statement",
+        "financial_calculation"
+    ):
+
+        if monetary_unit == "millions" and currency == "USD":
+            return "usd millions"
+
+        return "unverified"
+
+    # Default fallback
+    return "unverified"
+
 
 
 def validate_claim(claim, registry, metadata, argument_ids):
