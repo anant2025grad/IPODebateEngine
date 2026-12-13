@@ -32,12 +32,11 @@ def expected_unit(entry, metadata):
     if kind == 'financial_statement':
         if 'per share' in metric:
             return 'usd per share'
-        if 'shares outstanding' in metric:
-            return 'unverified'
-    if kind in ('financial_statement', 'financial_calculation'):
-        unit = metadata['financial'].get('monetary_unit')
-        return 'usd millions' if unit == 'millions' and metadata['financial'].get('currency') == 'USD' else 'unverified'
-    return 'unverified'
+        if metric.startswith("weighted-average shares outstanding"):
+            if metadata["financial"].get("share_unit") == "thousands":
+                return "thousands of shares"
+
+            return "unverified"
 
 
 def validate_claim(claim, registry, metadata, argument_ids):

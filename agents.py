@@ -36,6 +36,25 @@ Rules:
     post-IPO diluted share count.
 11. Do not present the supplied prospectus as independently verified.
 12. Return only a valid JSON object.
+13. For structured numerical claims, copy the exact metric
+    name from the cited evidence registry entry.
+14. Copy the exact period from the registry entry.
+    Use null when no period field exists.
+15. Use the following standardized measurement units:
+    - usd millions
+    - usd per share
+    - thousands of shares
+    - percent
+    - multiple
+    - count
+    - unverified
+16. Preserve the original sign of every financial value.
+17. Prefer structured financial evidence for numerical
+    claims. Narrative evidence may support arguments,
+    but its numerical claims cannot be independently
+    verified by the current validator.
+18. Include each numerical claim's evidence ID in its
+    parent argument's evidence_ids list.
 """
 
 

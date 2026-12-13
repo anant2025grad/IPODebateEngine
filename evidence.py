@@ -30,9 +30,17 @@ def build_evidence(income_statement, balance_sheet, cash_flow):
         "filing_type": "424B4",
         "source_file": "Anthropic, PBC - 424(b)(4).html",
         "currency": "USD",
-        "monetary_unit": None
+        "monetary_unit": "millions",
+        "share_unit": "thousands",
+        "per_share_unit": "USD",
+        "unit_verification": {
+            "verified": True,
+            "method": "Financial statement heading inspection",
+            "balance_sheet": "F-6 to F-7",
+            "income_statement": "F-8",
+            "cash_flow": "F-13 to F-14"
+        }
     }
-
     financial_statements = {
         'income_statement': dataframe_to_dict(income_statement),
         'balance_sheet': dataframe_to_dict(balance_sheet),

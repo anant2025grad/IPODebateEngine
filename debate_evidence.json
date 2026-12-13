@@ -2,8 +2,8 @@
     "metadata": {
         "schema_version": "1.0",
         "company": "Anthropic, PBC",
-        "created_at_utc": "2026-12-13T12:51:08.686215+00:00",
-        "evidence_hash": "4b6a916fba434635ca7cf29bd5d87d887515829d90455d7cf6663fb102c8f29d",
+        "created_at_utc": "2026-12-13T22:00:05.706708+00:00",
+        "evidence_hash": "06631a5b0c44362edaa87df7631902cde41772ea26d3f6089f308274e18c0494",
         "hash_algorithm": "SHA-256",
         "evidence_count": 435,
         "source_files": [
@@ -19,7 +19,16 @@
                 "filing_type": "424B4",
                 "source_file": "Anthropic, PBC - 424(b)(4).html",
                 "currency": "USD",
-                "monetary_unit": null
+                "monetary_unit": "millions",
+                "share_unit": "thousands",
+                "per_share_unit": "USD",
+                "unit_verification": {
+                    "verified": true,
+                    "method": "Financial statement heading inspection",
+                    "balance_sheet": "F-6 to F-7",
+                    "income_statement": "F-8",
+                    "cash_flow": "F-13 to F-14"
+                }
             },
             "retrieval": {
                 "chunk_size": 500,
@@ -4008,7 +4017,6 @@
             }
         },
         "warnings": [
-            "Prospectus monetary units have not been verified.",
             "The supplied prospectus is unverified case-study data.",
             "Comparable companies are valuation reference points, not direct equivalents.",
             "Narrative retrieval uses keyword relevance and may omit material disclosures.",
