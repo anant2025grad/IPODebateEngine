@@ -91,3 +91,5 @@ debate_results_backup.json
 # Local debugging scripts
 debug_validation.py
 test_validation.py
+# Backups of debates
+backups/

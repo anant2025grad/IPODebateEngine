@@ -1,9 +1,13 @@
-
 import json
 import math
 
 from gemini_client import GeminiClient
 from debate_context import verify_evidence_integrity
+from context_optimizer import (
+    optimize_evidence,
+    optimize_history,
+    compact_json
+)
 
 
 EVIDENCE_FILE = "debate_evidence.json"
@@ -291,30 +295,34 @@ class DebateAgent(BaseAgent):
     def build_prompt(self, context, round_number, history):
 
         if round_number not in ROUND_INSTRUCTIONS:
-            raise ValueError("Invalid debate round.")
+            raise ValueError("Invalid round number.")
 
         if not verify_evidence_integrity(context):
             raise ValueError("Evidence integrity check failed.")
+
+        optimized_evidence = optimize_evidence(
+            evidence=context["evidence"],
+            history=history,
+            chunks_per_theme=2
+        )
 
         payload = {
             "agent": self.name,
             "round": round_number,
             "round_instruction": ROUND_INSTRUCTIONS[round_number],
-            "evidence": context["evidence"],
-            "debate_history": history,
+            "evidence": optimized_evidence,
+            "debate_history": optimize_history(history),
             "required_response_structure": ARGUMENT_SCHEMA
         }
 
         return (
-            "Analyze the following JSON data and produce the "
-            "required response structure. Replace all example "
-            "values with appropriate values. Use empty lists "
-            "when a category does not apply.\n\n"
-            + json.dumps(
-                payload,
-                ensure_ascii=False,
-                allow_nan=False
-            )
+                "Analyze the following JSON data and produce "
+                "the required response structure. Replace example "
+                "values with appropriate values. Use empty lists "
+                "when a category does not apply. Cite only evidence "
+                "included in the supplied context. Do not assume "
+                "omitted disclosures do not exist.\n\n"
+                + compact_json(payload)
         )
 
     def validate_response(self, response, round_number, context):
@@ -527,21 +535,17 @@ class JudgeAgent(BaseAgent):
 
         payload = {
             "evidence": context["evidence"],
-            "debate_history": history,
+            "debate_history": optimize_history(history),
             "validation_results": validation_results,
             "scoring_weights": SCORING_WEIGHTS,
             "required_response_structure": JUDGE_SCHEMA
         }
 
         return (
-            "Evaluate both agents impartially. Return the "
-            "required JSON response structure. Score each "
-            "category from 0 to 10.\n\n"
-            + json.dumps(
-                payload,
-                ensure_ascii=False,
-                allow_nan=False
-            )
+                "Evaluate both agents impartially. "
+                "Return the required JSON response structure. "
+                "Score each category from 0 to 10.\n\n"
+                + compact_json(payload)
         )
 
     def evaluate(self, context, history, validation_results):
