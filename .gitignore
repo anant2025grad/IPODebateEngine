@@ -82,3 +82,12 @@ judge_results.json
 debate_history.json
 validation_results.json
 outputs/
+
+# Debate checkpoint backups
+debate_results.backup_*.json
+debate_results_backup.json
+*.json.tmp
+
+# Local debugging scripts
+debug_validation.py
+test_validation.py
