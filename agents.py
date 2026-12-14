@@ -3,12 +3,11 @@ import math
 
 from gemini_client import GeminiClient
 from debate_context import verify_evidence_integrity
-from context_optimizer import (
+from tools.context_optimizer import (
     optimize_evidence,
     optimize_history,
     compact_json
 )
-
 
 EVIDENCE_FILE = "debate_evidence.json"
 
