@@ -8,6 +8,10 @@ from tools.context_optimizer import (
     optimize_history,
     compact_json
 )
+from tools.response_schemas import (
+    DEBATE_RESPONSE_SCHEMA,
+    JUDGE_RESPONSE_SCHEMA
+)
 
 EVIDENCE_FILE = "debate_evidence.json"
 
@@ -256,30 +260,37 @@ class BaseAgent:
             client if client is not None else GeminiClient()
         )
 
-    def generate_response(self, prompt, temperature=0.3):
+    def generate_response(
+            self,
+            prompt,
+            temperature=0.3,
+            response_schema=None
+    ):
 
         result = self.client.generate(
             prompt=prompt,
             system_instruction=self.system_instruction,
             temperature=temperature,
-            json_output=True
+            json_output=True,
+            response_schema=response_schema
         )
 
         response = result["parsed_content"]
 
         if not isinstance(response, dict):
-            raise ValueError("Agent response must be a JSON object.")
+            raise ValueError("Expected a JSON object.")
 
         if response.get("agent") != self.name:
-            raise ValueError("Unexpected agent identifier.")
+            raise ValueError("Incorrect agent identity.")
 
         confidence = response.get("confidence")
 
         if (
-            not is_valid_number(confidence)
-            or not 0 <= confidence <= 1
+                not isinstance(confidence, (int, float))
+                or isinstance(confidence, bool)
+                or not 0 <= confidence <= 1
         ):
-            raise ValueError("Confidence must be between 0 and 1.")
+            raise ValueError("Invalid confidence score.")
 
         return {
             "agent": self.name,
@@ -311,7 +322,6 @@ class DebateAgent(BaseAgent):
             "round_instruction": ROUND_INSTRUCTIONS[round_number],
             "evidence": optimized_evidence,
             "debate_history": optimize_history(history),
-            "required_response_structure": ARGUMENT_SCHEMA
         }
 
         return (
@@ -481,7 +491,11 @@ class DebateAgent(BaseAgent):
             history
         )
 
-        result = self.generate_response(prompt)
+        result = self.generate_response(
+            prompt=prompt,
+            temperature=0.3,
+            response_schema=DEBATE_RESPONSE_SCHEMA
+        )
 
         result["validation"] = self.validate_response(
             result["response"],
@@ -537,7 +551,6 @@ class JudgeAgent(BaseAgent):
             "debate_history": optimize_history(history),
             "validation_results": validation_results,
             "scoring_weights": SCORING_WEIGHTS,
-            "required_response_structure": JUDGE_SCHEMA
         }
 
         return (
@@ -556,8 +569,9 @@ class JudgeAgent(BaseAgent):
         )
 
         result = self.generate_response(
-            prompt,
-            temperature=0.1
+            prompt=prompt,
+            temperature=0.1,
+            response_schema=JUDGE_RESPONSE_SCHEMA
         )
 
         response = result["response"]
